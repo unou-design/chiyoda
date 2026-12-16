@@ -8,7 +8,7 @@ html{width:100%}body{background:#e9ebee;font-family:"Noto Sans JP",sans-serif;co
 .slide{width:1280px;height:720px;background:#fff;margin:0 auto;position:relative;padding:44px 52px}
 h1{font-size:28px;font-weight:700;letter-spacing:.04em}
 .lead{font-size:13px;color:var(--gray);margin-top:10px;letter-spacing:.03em;line-height:1.7}
-.gantt{position:relative;margin-top:16px;display:grid;grid-template-columns:62px 230px 92px repeat(26,29px);grid-auto-rows:22px;font-size:11px}
+.gantt{position:relative;margin-top:16px;display:grid;grid-template-columns:62px 230px 92px repeat(29,27px);grid-auto-rows:22px;font-size:11px}
 .gantt>div{border-bottom:1px solid var(--line);display:flex;align-items:center}
 .mh{grid-row:1;background:var(--navy2);color:#fff;justify-content:center;font-weight:700;font-size:12px;border-right:1px solid #fff}
 .dy{grid-row:2;background:var(--card);justify-content:center;font-size:9.5px;color:#4B5563;border-right:1px solid var(--line);flex-direction:column;line-height:1.15}
@@ -21,52 +21,50 @@ h1{font-size:28px;font-weight:700;letter-spacing:.04em}
 .cell.wk{border-right:1px solid #9aa3ad}
 .bar{position:absolute;height:14px;border-radius:2px;background:var(--navy2)}
 .bar.c{background:var(--blue)}
-.bar.p{background:#fff;border:1.5px dashed var(--navy2)}
-.bar.pc{background:#fff;border:1.5px dashed var(--blue)}
 .ms{position:absolute;height:16px;background:var(--orange);color:#fff;border-radius:3px;font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center}
 .hol{position:absolute;background:repeating-linear-gradient(45deg,#eef0f3 0 6px,#e3e6ea 6px 12px);display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;letter-spacing:.3em;font-size:11px;font-weight:700;color:#6B7280}
 .legend{position:absolute;left:52px;bottom:44px;display:flex;gap:28px;font-size:11.5px;align-items:center}
 .legend i{display:inline-block;width:34px;height:11px;background:var(--navy2);vertical-align:middle;margin-right:7px;border-radius:2px}
 .legend i.c{background:var(--blue)}
-.legend i.p{background:#fff;border:1.5px dashed var(--navy2)}
 .legend b{display:inline-block;background:var(--orange);color:#fff;font-size:10px;padding:1px 7px;border-radius:3px;margin-right:7px}
 .note{position:absolute;left:52px;bottom:18px;font-size:11px;color:#4B5563}
 .foot{position:absolute;right:52px;bottom:18px;font-size:10px;color:#9aa3ad}
 </style></head><body>
 <div class="slide">
   <h1>写真の選定・編集から公開までのスケジュール</h1>
-  <p class="lead">12月16日時点の案。千葉（JFE）とJRの写真は掲載前に許可が必要なため、レタッチを「許可取り用の初期レタッチ」と「掲載用の最終レタッチ」の2段階に分けます。<br>JRは日程確定、千葉・許可不要の写真・バルクは調整中です。</p>
+  <p class="lead">12月16日時点。千葉（JFE）とJRの写真は掲載前に許可が必要なため、レタッチを「許可取り用の初期レタッチ」と「掲載用の最終レタッチ」の2段階に分けます。<br>バルク事業部は1/16（土）に撮影予定。公開に間に合わない場合は、公開後に写真を差し替えます。</p>
   <div class="gantt" id="g"></div>
-  <div class="legend"><span><i></i>unouタスク</span><span><i class="c"></i>千代田興業様タスク</span><span><i class="p"></i>日程調整中</span><span><b>共有</b>写真のご共有・公開</span></div>
+  <div class="legend"><span><i></i>unouタスク</span><span><i class="c"></i>千代田興業様タスク</span><span><b>共有</b>写真のご共有・公開</span></div>
   <p class="note">初期レタッチ：JFEとわかる建物・ロゴ、砂埃など写してはいけないものを消す／最終レタッチ：許可後に掲載用として仕上げる。1/11（月）は成人の日。</p>
   <div class="foot">unou inc.｜千代田興業株式会社御中</div>
 </div>
 <script>
-// 列：12/21〜25、正月休暇、1/4〜8、1/12〜15（1/11祝）、1/18〜22、1/25〜29
-const days=[["21","月"],["22","火"],["23","水"],["24","木"],["25","金"],["HOL",""],["4","月"],["5","火"],["6","水"],["7","木"],["8","金"],["11","月"],["12","火"],["13","水"],["14","木"],["15","金"],["18","月"],["19","火"],["20","水"],["21","木"],["22","金"],["25","月"],["26","火"],["27","水"],["28","木"],["29","金"]];
-const months=[["12月",6],["1月",20]];
-const HOL=5, OFF=[11];
+// 列：12/17〜18、12/21〜25、年末年始休暇、1/4〜8、1/11（祝）〜16（土）、1/18〜22、1/25〜29
+const days=[["17","木"],["18","金"],["21","月"],["22","火"],["23","水"],["24","木"],["25","金"],["HOL",""],["4","月"],["5","火"],["6","水"],["7","木"],["8","金"],["11","月"],["12","火"],["13","水"],["14","木"],["15","金"],["16","土"],["18","月"],["19","火"],["20","水"],["21","木"],["22","金"],["25","月"],["26","火"],["27","水"],["28","木"],["29","金"]];
+const months=[["12月",8],["1月",21]];
+const HOL=7, OFF=[13,18];
 // [カテゴリ, 作業, 担当, [[開始,終了,種別]], [[列,文字]]]
 const rows=[
- ["JR\n（確定）","写真選定","吉間",[[0,0]]],
- ["","初期レタッチ（許可取り用）","西長",[[1,2]]],
- ["","先方へ共有","西坂",[],[[3,"共有"]]],
- ["","許可の取得（1週間ほど）","千代田興業",[[4,4,"c"],[6,8,"c"]]],
- ["","最終レタッチ","西長",[[12,13]]],
- ["千葉\n（調整中）","写真選定","吉間",[[0,1,"p"]]],
- ["","初期レタッチ（許可取り用）","西長",[[2,4,"p"]]],
- ["","先方へ共有","西坂",[],[[4,"共有"]]],
- ["","許可の取得（半月ほど）","千代田興業",[[6,15,"pc"]]],
- ["","最終レタッチ","西長",[[16,17,"p"]]],
- ["許可不要\n（調整中）","写真選定（本社・浮島・扇島ほか）","吉間",[[0,4,"p"]]],
- ["","最終レタッチ","西長",[[6,8,"p"]]],
- ["バルク","撮影（年明け・日程調整中）","吉間・西長",[[6,10,"p"]]],
- ["","写真選定・最終レタッチ","吉間・西長",[[12,15,"p"]]],
- ["サイト","写真の差し替え（デザイン）","西長",[[6,10]]],
- ["","写真の差し替え（実装）","エンジニア",[[12,15]]],
- ["","許可が出た写真の差し替え","西長・エンジニア",[[16,18]]],
- ["","テスト・検収","千代田興業",[[16,20,"c"]]],
- ["","公開（1/25の週）","unou",[],[[21,"公開"]]],
+ ["JR","写真選定","吉間",[[2,2]]],
+ ["","初期レタッチ（許可取り用）","西長",[[3,4]]],
+ ["","先方へ共有","西坂",[],[[5,"共有"]]],
+ ["","許可の取得（1週間ほど）","千代田興業",[[6,6,"c"],[8,10,"c"]]],
+ ["","最終レタッチ","西長",[[14,15]]],
+ ["千葉","写真選定","吉間",[[2,3]]],
+ ["","初期レタッチ（許可取り用）","西長",[[4,6]]],
+ ["","先方へ共有","西坂",[],[[6,"共有"]]],
+ ["","許可の取得（半月ほど）","千代田興業",[[8,17,"c"]]],
+ ["","最終レタッチ","西長",[[19,20]]],
+ ["許可不要","写真選定（本社・浮島・扇島ほか）","吉間",[[0,6]]],
+ ["","最終レタッチ","西長",[[8,10]]],
+ ["バルク","撮影（1/16・土）","吉間・西長",[[18,18]]],
+ ["","写真選定・最終レタッチ","吉間・西長",[[19,23]]],
+ ["","写真の差し替え（間に合わなければ公開後）","西長・エンジニア",[[24,26]]],
+ ["サイト","写真の差し替え（デザイン）","西長",[[8,12]]],
+ ["","写真の差し替え（実装）","エンジニア",[[14,17]]],
+ ["","許可が出た写真の差し替え","西長・エンジニア",[[19,21]]],
+ ["","テスト・検収","千代田興業",[[19,23,"c"]]],
+ ["","公開（1/25の週）","unou",[],[[24,"公開"]]],
 ];
 const g=document.getElementById('g');
 let html='<div class="hd" style="grid-column:1">区分</div><div class="hd" style="grid-column:2">作業</div><div class="hd" style="grid-column:3">担当</div>';
@@ -74,16 +72,16 @@ let col=4;months.forEach(([m,n])=>{html+=`<div class="mh" style="grid-column:${c
 days.forEach(([d,w],i)=>{html+=`<div class="dy${OFF.includes(i)?' off':''}" style="grid-column:${i+4}">${d==='HOL'?'':d+'<br>'+w}</div>`;});
 const cats={};let last;rows.forEach((r,i)=>{if(r[0]){last=r[0]+'#'+i;cats[last]=[i];}else{cats[last].push(i);}});
 Object.entries(cats).forEach(([k,v])=>{html+=`<div class="cat" style="grid-column:1;grid-row:${v[0]+3}/${v[v.length-1]+4}">${k.split('#')[0].replace('\n','<br>')}</div>`;});
-const wkEnd=[4,5,10,15,20];
+const wkEnd=[1,6,7,12,18,23];
 rows.forEach((r,i)=>{html+=`<div class="lb" style="grid-column:2;grid-row:${i+3}">${r[1]}</div><div class="ow" style="grid-column:3;grid-row:${i+3}">${r[2]}</div>`;
- for(let c=0;c<26;c++){html+=`<div class="cell${wkEnd.includes(c)?' wk':''}" style="grid-column:${c+4};grid-row:${i+3}"></div>`;}});
+ for(let c=0;c<29;c++){html+=`<div class="cell${wkEnd.includes(c)?' wk':''}" style="grid-column:${c+4};grid-row:${i+3}"></div>`;}});
 g.innerHTML=html;
-const X0=62+230+92, W=29, Y0=44, H=22;
+const X0=62+230+92, W=27, Y0=44, H=22;
 rows.forEach((r,i)=>{
  r[3].forEach(([s,e,t])=>{const b=document.createElement('div');b.className='bar'+(t?' '+t:'');b.style.left=(X0+s*W+2)+'px';b.style.width=((e-s+1)*W-4)+'px';b.style.top=(Y0+i*H+4)+'px';g.appendChild(b);});
  (r[4]||[]).forEach(([c,t])=>{const b=document.createElement('div');b.className='ms';b.textContent=t;b.style.left=(X0+c*W+1)+'px';b.style.width=(W-2)+'px';b.style.top=(Y0+i*H+3)+'px';g.appendChild(b);});
 });
-[[HOL,'年末年始休暇'],[11,'祝']].forEach(([c,t])=>{const h=document.createElement('div');h.className='hol';h.style.left=(X0+c*W)+'px';h.style.width=W+'px';h.style.top=Y0+'px';h.style.height=(rows.length*H)+'px';h.textContent=t;g.appendChild(h);});
+[[HOL,'年末年始休暇'],[13,'祝']].forEach(([c,t])=>{const h=document.createElement('div');h.className='hol';h.style.left=(X0+c*W)+'px';h.style.width=W+'px';h.style.top=Y0+'px';h.style.height=(rows.length*H)+'px';h.textContent=t;g.appendChild(h);});
 const fit=()=>{const sl=document.querySelector('.slide');const sc=Math.min(1,(window.innerWidth-48)/1280);sl.style.transformOrigin='top left';sl.style.transform=`scale(${sc})`;sl.style.marginLeft=Math.max(0,(window.innerWidth-48-1280*sc)/2)+'px';document.body.style.height=(720*sc+48)+'px';};
 addEventListener('resize',fit);fit();
 </script>
