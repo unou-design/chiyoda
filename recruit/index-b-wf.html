@@ -288,10 +288,10 @@
 </div>
 
 <section id="about">
-  <div style="display:grid;grid-template-columns:460px 1fr;gap:80px;align-items:start;min-height:1100px;">
-    <div>
+  <div style="display:grid;grid-template-columns:460px 1fr;gap:80px;align-items:start;min-height:960px;">
+    <div style="position:sticky;top:60px;">
       <p class="eyebrow">About Us</p>
-      <div style="margin-top:28px;"><p style="font-size:18px;font-weight:700;line-height:2.2;letter-spacing:.06em;color:var(--ink);margin:0 0 30px;">当たり前の毎日は、誰かが支えている。</p><p style="font-size:18px;font-weight:700;line-height:2.2;letter-spacing:.06em;color:var(--ink);margin:0 0 30px;">鉄をつくる製鉄所。<br>食卓に届く食品の原料。<br>まちの道路と下水。<br>旅の始まりと終わり。</p><p style="font-size:18px;font-weight:700;line-height:2.2;letter-spacing:.06em;color:var(--ink);margin:0 0 30px;">私たちは85年、その現場に立ってきた。<br>運ぶ。清める。預かる。<br>仕事は違っても、やることはひとつ。<br>止めずに、つなぐこと。</p><p style="font-size:18px;font-weight:700;line-height:2.2;letter-spacing:.06em;color:var(--ink);margin:0 0 30px;">現場で技術を磨きながら、<br>つなぐ先を広げてきた。<br>いま、五つの事業が<br>産業と暮らしを支えている。</p><p style="font-size:18px;font-weight:700;line-height:2.2;letter-spacing:.06em;color:var(--ink);margin:0 0 30px;">この仕事は、一人ではできない。<br>隣で教える先輩がいて、<br>背中を預けられる仲間がいる。</p><p style="font-size:18px;font-weight:700;line-height:2.2;letter-spacing:.06em;color:var(--ink);margin:0 0 30px;">次の時代も、止めないために。</p></div>
+      <div style="margin-top:28px;"><p style="font-size:18px;font-weight:700;line-height:2.2;letter-spacing:.06em;color:var(--ink);margin:0 0 30px;">当たり前の毎日は、誰かが支えている。<br>鉄をつくる製鉄所。<br>食卓に届く食品の原料。<br>まちの道路と下水。<br>旅の始まりと終わり。</p><p style="font-size:18px;font-weight:700;line-height:2.2;letter-spacing:.06em;color:var(--ink);margin:0 0 30px;">私たちは85年、止めずにつないできた。</p><p style="font-size:18px;font-weight:700;line-height:2.2;letter-spacing:.06em;color:var(--ink);margin:0 0 30px;">現場で技術を磨きながら、<br>つなぐ先を広げてきた。<br>いま、五つの事業が<br>産業と暮らしを支えている。</p><p style="font-size:18px;font-weight:700;line-height:2.2;letter-spacing:.06em;color:var(--ink);margin:0 0 30px;">この仕事は、一人ではできない。<br>だから、仲間とともに走り続ける。</p></div>
       <a class="btnline" href="../corporate/business-wf.html" style="margin-top:10px;">事業を見る <svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#1a1a1a" stroke-width="1.5"/></svg></a>
     </div>
     <div style="position:sticky;top:60px;">
@@ -307,7 +307,7 @@
 (function(){
   var sec=document.getElementById('about'),ph=document.getElementById('aboutPhoto'),dg=document.getElementById('aboutDiagram');
   function upd(){
-    var on=sec.getBoundingClientRect().top<-220;
+    var on=sec.getBoundingClientRect().top<-170;
     ph.style.opacity=on?0:1; dg.style.opacity=on?1:0;
   }
   window.addEventListener('scroll',upd,{passive:true}); upd();
