@@ -33,6 +33,7 @@ td.c{text-align:center;vertical-align:middle;font-size:15px;font-weight:700;colo
 td.s,.s{color:var(--sec);}
 .g2{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
 .g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;}
+.g4x{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:12px;}
 .box{border:1px solid var(--line);padding:14px 18px;background:#fff;}
 .box.f{background:var(--card);}
 .box h3{font-size:15px;margin-bottom:6px;line-height:1.5;}
@@ -498,20 +499,60 @@ td.s,.s{color:var(--sec);}
 
 <!-- BG -->
 <div class="slide">
-  <div class="no">20<span>各セクションの設計背景</span></div>
-  <h2>各セクションは、候補者の認識をどう変えるかから設計している</h2>
-  <p class="lead">採用ターゲットがいま持っている認識を出発点に、セクションごとに「どう思ってもらいたいか」を決め、そのための見せ方を選びました。</p>
-  <table style="margin-top:12px;">
-    <thead><tr><th style="width:150px;">セクション</th><th style="width:170px;">ねらい</th><th style="width:230px;">候補者のいまの認識</th><th style="width:280px;">変えたい認識</th><th>そのための見せ方</th></tr></thead>
-    <tbody><tr><th>About Us</th><td class="s"><b>会社への信頼をつくる</b></td><td class="s">大手のほうが良い。知らない会社は、規模も先行きも不安</td><td class="s">信頼できそうな会社、きれいな会社。事業を複数持っていて、基盤も大きそう</td><td class="s">本社の写真から入り、スクロールで5つの事業の図に切り替える。宣言文で「85年」「五つの事業」を伝える</td></tr><tr><th>仕事を知る</th><td class="s"><b>職種ごとの思い込みを変える</b></td><td class="s">ドライバーは遠距離で帰りが遅く、大変な仕事</td><td class="s">構内ドライバーは規則的な稼働で、家族も安心。力も要らない。職種ごとに、思っていた仕事と違うと気づいてもらう</td><td class="s">職種ごとの写真カードに、その仕事への思い込みを変える2行のメッセージを置く（例：食品原料ドライバーは「荷下ろしは少なめ。黙々と走りたい人に。」）</td></tr><tr><th>制度を知る</th><td class="s"><b>条件の見方を変える</b></td><td class="s">いちばん重視するのは条件面。目先の給料と働きやすさで比べている</td><td class="s">長く働くほど、評価と給料が上がる。長く働ける制度がそろっていて、実績もある。だから安心して続けられる</td><td class="s">「給与と評価」「手当と支援」の2つの箱と、実績を示す数字3つ（平均勤続年数・有給取得率・資格を取得した社員数）</td></tr><tr><th>未経験者も大歓迎です</th><td class="s"><b>未経験の人を歓迎していると伝える</b></td><td class="s">免許や経験がないと、応募しても難しそう</td><td class="s">未経験から始めた人が多い。入ってから先輩が隣で教えてくれる</td><td class="s">ほかの情報に埋もれないよう、独立したセクションにする。先輩が教えている写真と、数字4つ（未経験で入社した社員の割合など）</td></tr></tbody>
-  </table>
-  <div class="concl"><b>制度を知るの考え方：</b>どこまで行っても、採用ターゲットが重視しているのは条件面です。目先の金額で大手と比べると不利になりやすいので、「長く働くほど給料が上がる」「長く働ける制度と実績がある」という時間軸の見方に切り替えてもらいます。</div>
+  <div class="no">20<span>設計背景｜About Us</span></div>
+  <h2>About Us｜大手と比べても、信頼できる会社だと思ってもらう</h2>
+  <p class="lead">ねらいは、会社への信頼をつくることです。仕事や条件の話に入る前に、会社そのものへの不安をなくします。</p>
+  <div class="flow" style="margin-top:14px;"><div class="st" style="background:var(--card);"><span class="lab">候補者のいまの認識</span><p style="font-size:14.5px;line-height:1.75;color:var(--ink);margin-top:8px;">大手のほうが良い。名前を知らない会社は、規模も先行きも不安。</p></div><div class="ar" style="width:56px;"><svg width="40" height="20" viewBox="0 0 40 20"><line x1="0" y1="10" x2="30" y2="10" stroke="#6B7280" stroke-width="1.5"/><polygon points="30,4 40,10 30,16" fill="#6B7280"/></svg></div><div class="st" style="border-color:var(--ink);"><span class="lab">変えたい認識</span><p style="font-size:14.5px;line-height:1.75;color:var(--ink);font-weight:700;margin-top:8px;">信頼できそうな会社、きれいな会社。事業を複数やっていて、基盤も大きそう。</p></div></div>
+  <p class="lead b" style="margin-top:18px;font-size:12px;letter-spacing:.06em;color:var(--gray);">そのための見せ方</p>
+  <div class="g3" style="margin-top:12px;"><div class="box"><h3>本社の写真から入る</h3><p>最初に本社の写真を大きく見せて、きちんとした会社、きれいな会社という第一印象をつくる。</p></div><div class="box"><h3>事業の図に切り替える</h3><p>スクロールを進めると、「つなぐ」を中心にした5つの事業の図に切り替わる。事業が複数あり、基盤が大きいことが一目でわかる。</p></div><div class="box"><h3>見出しと宣言文</h3><p>見出しは「産業と暮らしを、つなぎ続ける。」。宣言文で、製鉄所・食品・まち・旅を支えていること、「85年」「五つの事業」を伝える。</p></div></div>
+  
   <div class="foot">採用ブランド設計（仮説 v2）<b>20</b></div>
+</div>
+
+<div class="slide">
+  <div class="no">21<span>設計背景｜仕事を知る</span></div>
+  <h2>仕事を知る｜職種ごとの思い込みを変える</h2>
+  <p class="lead">ねらいは、各職種に対する認識を変えることです。職種名から想像する仕事と、千代田興業の実際の仕事の違いを、写真カードの2行で伝えます。</p>
+  <div class="flow" style="margin-top:14px;"><div class="st" style="background:var(--card);"><span class="lab">候補者のいまの認識</span><p style="font-size:14.5px;line-height:1.75;color:var(--ink);margin-top:8px;">ドライバーは遠距離で、帰りが遅くなる。大変な仕事。</p></div><div class="ar" style="width:56px;"><svg width="40" height="20" viewBox="0 0 40 20"><line x1="0" y1="10" x2="30" y2="10" stroke="#6B7280" stroke-width="1.5"/><polygon points="30,4 40,10 30,16" fill="#6B7280"/></svg></div><div class="st" style="border-color:var(--ink);"><span class="lab">変えたい認識</span><p style="font-size:14.5px;line-height:1.75;color:var(--ink);font-weight:700;margin-top:8px;">千代田興業の仕事は、思っていたものと違う。構内ドライバーは規則的な稼働で、家族も安心。</p></div></div>
+  <p class="lead b" style="margin-top:18px;font-size:12px;letter-spacing:.06em;color:var(--gray);">そのための見せ方</p>
+  <table style="margin-top:10px;">
+    <thead><tr><th style="width:190px;">職種</th><th style="width:330px;">一般的に持たれている認識</th><th>カードのメッセージ（変えたい認識）</th></tr></thead>
+    <tbody>
+      <tr><th>構内ドライバー</th><td class="s">ドライバーは遠距離で、帰りが遅くなる。大変な仕事</td><td><b>規則的な稼働で、家族も安心。</b><br><b>力は要らない。確実さが求められる仕事。</b></td></tr>
+      <tr><th>食品原料ドライバー</th><td class="s">荷物の積み下ろしが多く、人とのやり取りも多い</td><td><b>暮らしに身近な、食品の原料を運ぶ。</b><br><b>荷下ろしは少なめ。黙々と走りたい人に。</b></td></tr>
+      <tr><th>パーキング運営</th><td class="s">これから整理</td><td><b>羽田空港近くで、旅の最初と最後を受け持つ。</b><br><b>車好きと接客の経験が生きる。</b></td></tr>
+      <tr><th>清掃ドライバー／清掃スタッフ</th><td class="s">これから整理</td><td class="s">メッセージは未設定（職種名と勤務地のみ掲載）</td></tr>
+    </tbody>
+  </table>
+  
+  <div class="foot">採用ブランド設計（仮説 v2）<b>21</b></div>
+</div>
+
+<div class="slide">
+  <div class="no">22<span>設計背景｜制度を知る</span></div>
+  <h2>制度を知る｜目先の条件から、長く働く安心へ見方を変える</h2>
+  <p class="lead">どこまで行っても、採用ターゲットが重視しているのは条件面です。その見方を、目先の金額から「長く働くとどうなるか」に切り替えてもらいます。</p>
+  <div class="flow" style="margin-top:14px;"><div class="st" style="background:var(--card);"><span class="lab">候補者のいまの認識</span><p style="font-size:14.5px;line-height:1.75;color:var(--ink);margin-top:8px;">いちばん重視するのは条件面。目先の給料と働きやすさをメインに見ている。</p></div><div class="ar" style="width:56px;"><svg width="40" height="20" viewBox="0 0 40 20"><line x1="0" y1="10" x2="30" y2="10" stroke="#6B7280" stroke-width="1.5"/><polygon points="30,4 40,10 30,16" fill="#6B7280"/></svg></div><div class="st" style="border-color:var(--ink);"><span class="lab">変えたい認識</span><p style="font-size:14.5px;line-height:1.75;color:var(--ink);font-weight:700;margin-top:8px;">長く働くほど、評価と給料が上がる。長く働ける制度が充実していて、実績もある。</p></div></div>
+  <p class="lead b" style="margin-top:18px;font-size:12px;letter-spacing:.06em;color:var(--gray);">そのための見せ方</p>
+  <div class="g4x" style="margin-top:12px;"><div class="box"><h3>全体のコピー</h3><p>「長く続けられる制度と風土があるから、働く人も家族も、安心できます。」長く働ける安心感を最初に言う。</p></div><div class="box"><h3>給与と評価</h3><p>「長く続けられるから、評価と給与が高くなる。」右肩上がりの図と、技能手当・評価・賞与の3項目。</p></div><div class="box"><h3>手当と支援</h3><p>「長く続けるための、支援が充実。」資格取得・家族・通勤・装備の4つと、育児休業・社員紹介制度。</p></div><div class="box"><h3>実績の数字</h3><p>平均勤続年数、有給取得率、会社の支援で資格を取得した社員数。制度が実際に使われていることを示す。</p></div></div>
+  <div class="concl"><b>前提：</b>平均勤続年数や賞与などの数字が確定していること。数字が出せない項目は、見せ方を変える必要があります。</div>
+  <div class="foot">採用ブランド設計（仮説 v2）<b>22</b></div>
+</div>
+
+<div class="slide">
+  <div class="no">23<span>設計背景｜未経験者も大歓迎です</span></div>
+  <h2>未経験者も大歓迎です｜未経験の人に、自分も対象だと思ってもらう</h2>
+  <p class="lead">未経験の人を歓迎していることを伝えるために、ほかの情報とは分けて、特別なセクションを設けています。</p>
+  <div class="flow" style="margin-top:14px;"><div class="st" style="background:var(--card);"><span class="lab">候補者のいまの認識</span><p style="font-size:14.5px;line-height:1.75;color:var(--ink);margin-top:8px;">免許や経験がないと、応募しても難しそう。</p></div><div class="ar" style="width:56px;"><svg width="40" height="20" viewBox="0 0 40 20"><line x1="0" y1="10" x2="30" y2="10" stroke="#6B7280" stroke-width="1.5"/><polygon points="30,4 40,10 30,16" fill="#6B7280"/></svg></div><div class="st" style="border-color:var(--ink);"><span class="lab">変えたい認識</span><p style="font-size:14.5px;line-height:1.75;color:var(--ink);font-weight:700;margin-top:8px;">未経験から始めた人が多い。入ってから、先輩が隣で教えてくれる。</p></div></div>
+  <p class="lead b" style="margin-top:18px;font-size:12px;letter-spacing:.06em;color:var(--gray);">そのための見せ方</p>
+  <div class="g3" style="margin-top:12px;"><div class="box"><h3>独立したセクションにする</h3><p>仕事や制度の説明に埋もれないよう、見出し「未経験者も大歓迎です」で一つのセクションとして立てる。</p></div><div class="box"><h3>先輩が教えている写真</h3><p>運転席の隣や車両の横で、先輩が教えている場面を大きく見せる。</p></div><div class="box"><h3>数字4つ</h3><p>未経験で入社した社員の割合（構内物流で約9割）、資格を取得した社員数、支援している資格の数、独り立ちまでの目安。</p></div></div>
+  
+  <div class="foot">採用ブランド設計（仮説 v2）<b>23</b></div>
 </div>
 
 <!-- AB -->
 <div class="slide">
-  <div class="no">21<span>WFの2案</span></div>
+  <div class="no">24<span>WFの2案</span></div>
   <h2>採用トップは、王道のA案と、尖らせたB案の2案で提案する</h2>
   <p class="lead">A案は現在のWFです。B案は本資料の設計（大手を見ている20〜40歳に、見劣りせず、仕事と人で抜け出す）をそのまま形にしたものです。下層ページは共通で使えます。</p>
   <table style="margin-top:12px;">
@@ -526,12 +567,12 @@ td.s,.s{color:var(--sec);}
     </tbody>
   </table>
   <div class="concl"><b>WF：</b>A案 recruit/index-wf.html ／ B案 recruit/index-b-wf.html。どちらかに決めるほか、A案の世界観に、B案の「仕事を知る」の写真カードだけ取り入れる折衷もできます。</div>
-  <div class="foot">採用ブランド設計（仮説 v2）<b>21</b></div>
+  <div class="foot">採用ブランド設計（仮説 v2）<b>24</b></div>
 </div>
 
 <!-- 15 次に確かめること -->
 <div class="slide">
-  <div class="no">22<span>次に確かめること</span></div>
+  <div class="no">25<span>次に確かめること</span></div>
   <h2>撮影日の取材と、次回定例で確かめたいこと</h2>
   <p class="lead">ここが固まると、KVのメッセージを言い切れるか、募集要項の数字が大手と並べて見劣りしないかが決まります。</p>
   <div class="g3" style="margin-top:16px;">
@@ -539,12 +580,12 @@ td.s,.s{color:var(--sec);}
     <div class="box"><h3>選考と競合</h3><ul><li>応募者・内定者が、ほかにどの会社を受けていたか（大手の名前が出るか）</li><li>ベンチマークの社名を先方資料に出してよいか（取引関係の確認）</li><li>内定辞退があれば、その理由</li><li>面接で「入社を決めた一言」は何だったか</li></ul></div>
     <div class="box"><h3>事実の確認</h3><ul><li>職種ごとの月給・想定年収・勤務時間・休日</li><li>長距離・夜勤の有無（職種別）</li><li>平均勤続年数・未経験入社率・有給取得率の掲載値</li><li>資格取得支援で会社が負担する範囲、対象の資格、取得者数</li></ul></div>
   </div>
-  <div class="foot">採用ブランド設計（仮説 v2）<b>22</b></div>
+  <div class="foot">採用ブランド設計（仮説 v2）<b>25</b></div>
 </div>
 
 <!-- 16 ご提供いただきたい情報 -->
 <div class="slide">
-  <div class="no">23<span>ご提供いただきたい情報</span></div>
+  <div class="no">26<span>ご提供いただきたい情報</span></div>
   <h2>ご提供いただきたい情報</h2>
   <p class="lead">まとまった資料がなければ、箇条書きや口頭でも構いません。受け取ったものから「済」に更新します。</p>
   <table style="margin-top:12px;">
@@ -559,7 +600,7 @@ td.s,.s{color:var(--sec);}
       <tr><th>情報設計</th><td>取材にご協力いただける社員（撮影日）</td><td class="s">人を知る（CHIYODA WAY）の記事</td><td class="c lo" style="font-size:12px;color:#9aa3ad;">未</td></tr>
     </tbody>
   </table>
-  <div class="foot">採用ブランド設計（仮説 v2）<b>23</b></div>
+  <div class="foot">採用ブランド設計（仮説 v2）<b>26</b></div>
 </div>
 
 </body>
