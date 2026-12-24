@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="UTF-8">
-<meta name="robots" content="noindex,nofollow"><title>環境を知る — 千代田興業 採用サイト WF</title>
+<meta name="robots" content="noindex,nofollow"><title>制度を知る — 千代田興業 採用サイト WF</title>
 <style>
 /* UNOU WF base styles — 1440px fixed, achromatic, real-DOM (Figma import safe) */
 :root{--ink:#1a1a1a;--gray-1:#f5f5f5;--gray-2:#e4e4e4;--gray-3:#c9c9c9;--gray-4:#8a8a8a;--line:#d0d0d0;--dark:#3a3a3a;}
@@ -212,86 +212,142 @@
   .prof .ph{height:520px;}
   .prof .nm{font-size:30px;font-weight:700;margin:8px 0;}
   .prof .meta{font-size:13px;color:var(--gray-4);letter-spacing:.06em;}
-</style></head><body>
+
+  .kvb{width:1440px;height:720px;background:var(--gray-3);border-bottom:1px solid var(--line);position:relative;overflow:hidden;}
+  .kvb .shade{position:absolute;left:0;top:0;bottom:0;width:58%;background:rgba(20,20,20,.6);}
+  .kvb .copy{position:absolute;left:120px;top:250px;color:#fff;}
+  .kvb .copy h1{font-size:68px;line-height:1.45;color:#fff;letter-spacing:.04em;}
+  .kvb .copy p{font-size:18px;line-height:2;color:#e6e6e6;margin-top:36px;max-width:640px;}
+  .kvb .strip{position:absolute;left:0;right:0;bottom:0;height:150px;background:#fff;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);}
+  .kvb .strip div{border-right:1px solid var(--line);padding:30px 32px;}
+  .kvb .strip div:last-child{border-right:none;}
+  .kvb .strip span{display:block;font-size:12px;color:var(--gray-4);letter-spacing:.08em;}
+  .kvb .strip b{font-size:38px;font-weight:700;line-height:1.3;}
+  .kvb .strip b small{font-size:15px;margin-left:3px;}
+  .reason{display:grid;grid-template-columns:120px 1fr 520px;gap:48px;align-items:center;border-top:1px solid var(--ink);padding:44px 0;}
+  .reason .n{font-size:64px;font-weight:700;line-height:1;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;}
+  .reason h3{font-size:30px;line-height:1.5;margin-bottom:12px;}
+  .reason p{font-size:15px;line-height:2;color:#333;}
+  .reason .ph{height:260px;}
+  .door{border:1px solid var(--ink);background:#fff;display:block;}
+  .door .ph{height:300px;border:none;border-bottom:1px dashed var(--gray-3);}
+  .door .b{padding:28px 28px 30px;}
+  .door h3{font-size:26px;margin:4px 0 10px;}
+  .door p{font-size:13.5px;line-height:1.9;color:#444;}
+  .door dl{display:grid;grid-template-columns:84px 1fr;border-top:1px solid var(--line);margin-top:18px;}
+  .door dt,.door dd{font-size:13px;padding:10px 0;border-bottom:1px solid var(--line);}
+  .door dt{color:var(--gray-4);font-weight:600;}
+  .door dd{font-weight:700;}
+  .cmp{width:100%;border-collapse:collapse;table-layout:fixed;}
+  .cmp th,.cmp td{border-bottom:1px solid var(--line);padding:20px 20px;text-align:left;font-size:14.5px;line-height:1.9;vertical-align:top;}
+  .cmp thead th{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);font-size:13px;letter-spacing:.06em;}
+  .cmp tbody th{color:var(--gray-4);font-weight:600;font-size:13px;}
+  .cmp td.me{background:var(--gray-1);font-weight:700;}
+  .road{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);}
+  .road div{padding:28px 22px;border-right:1px solid var(--line);}
+  .road div:last-child{border-right:none;}
+  .road .t{font-size:12px;letter-spacing:.12em;color:var(--gray-4);font-weight:600;}
+  .road b{display:block;font-size:18px;margin:6px 0 8px;}
+  .road p{font-size:13px;line-height:1.8;color:#444;}
+  .voice{border:1px solid var(--line);background:#fff;display:block;}
+  .voice .ph{height:340px;border:none;border-bottom:1px dashed var(--gray-3);}
+  .voice .b{padding:24px 26px 28px;}
+  .voice .q{font-size:19px;font-weight:700;line-height:1.7;}
+  .voice .m{font-size:12px;color:var(--gray-4);letter-spacing:.06em;margin-top:12px;}
+
+  .why{border-top:1px solid var(--ink);padding:26px 0 0;}
+  .why .n{font-size:13px;letter-spacing:.14em;color:var(--gray-4);font-weight:600;}
+  .why h3{font-size:22px;line-height:1.6;margin:6px 0 10px;}
+  .why p{font-size:14px;line-height:1.95;color:#333;}
+  .stepx{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--ink);background:#fff;}
+  .stepx .c{padding:26px 22px 24px;border-right:1px solid var(--line);}
+  .stepx .c:last-child{border-right:none;}
+  .stepx .t{font-size:12px;letter-spacing:.12em;color:var(--gray-4);font-weight:600;}
+  .stepx b.h{display:block;font-size:19px;margin:6px 0 8px;}
+  .stepx p{font-size:13px;line-height:1.8;color:#444;min-height:72px;}
+  .stepx .pay{border-top:1px solid var(--line);margin-top:14px;padding-top:12px;}
+  .stepx .pay span{display:block;font-size:11px;color:var(--gray-4);letter-spacing:.06em;}
+  .stepx .pay b{font-size:24px;font-weight:700;}
+  .stepx .pay b small{font-size:12px;margin-left:2px;}
+  .sys{border:1px solid var(--line);background:#fff;padding:26px 26px 24px;}
+  .sys h3{font-size:19px;margin:4px 0 12px;}
+  .sys .r{display:grid;grid-template-columns:1fr auto;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px;}
+  .sys .r span{font-size:12px;color:var(--gray-4);}
+</style>
+<style>
+.cap{width:1440px;padding:40px 120px 16px;font-size:20px;font-weight:700;background:#fff;}
+.cap small{display:block;font-size:14px;font-weight:400;color:#555;margin-top:4px;}
+.sh{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end;margin-bottom:40px;}
+.sh h2{font-size:40px;line-height:1.3;margin:0;}
+.big{font-size:34px;font-weight:700;line-height:1.6;}
+.sub{font-size:15px;color:#333;margin-top:16px;line-height:2;}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);}
+.nm{display:block;padding:32px 28px;border-right:1px solid var(--line);}
+.nm:last-child{border-right:none;}
+.nm b{display:inline;font-size:52px;font-weight:700;line-height:1.1;}
+.nm b small{font-size:18px;margin-left:4px;display:inline;}
+.nm span{display:block;font-size:13px;color:#444;margin-top:8px;}
+.tc{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+.tcard{display:block;border:1px solid var(--line);background:#fff;padding:36px 36px 32px;}
+.tcard .c-en{font-size:11px;letter-spacing:.14em;color:var(--gray-4);font-weight:600;}
+.tcard h3{font-size:16px;margin:4px 0 14px;}
+.tcard .hl{font-size:26px;font-weight:700;line-height:1.6;margin-bottom:24px;}
+.tcard .more{display:flex;justify-content:flex-end;align-items:center;gap:10px;font-size:13px;font-weight:600;margin-top:24px;}
+.icons{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;height:150px;align-items:center;}
+.icons div{text-align:center;font-size:13px;font-weight:600;}
+.icons i{display:flex;width:64px;height:64px;border:1px dashed var(--gray-3);border-radius:50%;margin:0 auto 10px;align-items:center;justify-content:center;font-size:10px;color:var(--gray-4);font-style:normal;}
+/* page */
+.pg-hero{padding:64px 120px 56px;background:var(--gray-1);}
+.pg-hero h1{font-size:44px;line-height:1.3;}
+.pg-hero .lead{font-size:22px;font-weight:700;line-height:1.8;margin-top:20px;}
+.jnav{display:flex;padding:0 120px;border-bottom:1px solid var(--line);background:#fff;}
+.jnav a{font-size:15px;font-weight:600;padding:20px 32px 20px 0;margin-right:8px;}
+.blk{padding:80px 120px;}
+.blk-h{display:grid;grid-template-columns:80px 1fr;gap:8px 24px;align-items:baseline;padding-bottom:24px;border-bottom:1px solid var(--ink);margin-bottom:40px;}
+.blk-h .no{font-size:14px;font-weight:700;letter-spacing:.1em;color:var(--gray-4);}
+.blk-h h2{font-size:30px;margin:0;line-height:1.4;}
+.blk-h p{grid-column:2;font-size:20px;font-weight:700;line-height:1.7;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;}
+.rows{border-top:1px solid var(--line);}
+.rows div{display:grid;grid-template-columns:200px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);font-size:15px;}
+.rows b{font-weight:700;}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+.bx{border:1px solid var(--line);background:#fff;padding:26px 26px 28px;}
+.bx h3{font-size:17px;margin-bottom:8px;}
+.bx p{font-size:14px;color:#444;line-height:1.9;}
+.lic{border:1px solid var(--line);background:#fff;}
+.lic .ph{height:130px;border-width:0 0 1px 0;}
+.lic div.t{padding:16px 18px;font-size:15px;font-weight:700;}
+.note{font-size:12px;color:var(--gray-4);margin-top:16px;}
+.faq{border-top:1px solid var(--ink);}
+.faq div{display:grid;grid-template-columns:40px 1fr 24px;gap:12px;padding:22px 0;border-bottom:1px solid var(--line);font-size:16px;font-weight:600;}
+.cta{background:var(--dark);color:#fff;padding:72px 120px;display:grid;grid-template-columns:1fr auto auto;gap:20px;align-items:center;}
+.cta h2{color:#fff;margin:0;font-size:28px;}
+.cta .b1{border:1px solid #fff;color:#fff;padding:16px 36px;font-size:14px;font-weight:600;}
+.cta .b2{background:#fff;color:var(--ink);padding:16px 36px;font-size:14px;font-weight:600;}
+</style>
+</head><body>
 <div class="hd">
-  <a class="logo" href="index-wf.html"><img src="../assets/logo.png" alt="千代田興業株式会社" style="height:44px;width:auto;display:block;"><span class="rc">RECRUIT</span></a>
-  <nav><a href="index-wf.html#company">会社を知る</a><a href="work-wf.html">仕事を知る</a><a href="people-wf.html">人を知る</a><a href="environment-wf.html" class="on">環境を知る</a><a href="entry-wf.html">募集職種</a></nav>
+  <a class="logo" href="index-b-wf.html"><img src="../assets/logo.png" alt="千代田興業株式会社" style="height:44px;width:auto;display:block;"><span class="rc">RECRUIT</span></a>
+  <nav><a href="index-b-wf.html#about">会社を知る</a><a href="work-wf.html">仕事を知る</a><a href="people-wf.html">人を知る</a><a class="on" href="environment-wf.html">制度を知る</a><a href="entry-wf.html">募集職種</a></nav>
   <a class="btn" href="entry-wf.html">エントリー</a>
 </div>
-<section class="hero"><p class="crumb">RECRUIT TOP &nbsp;/&nbsp; 環境を知る</p><h1>環境を知る</h1><p class="lead" style="max-width:900px;">ビジョンは「現場が誇りを持ち 家族が安心できる 会社であり続ける」。長く安心して働けることを、いちばん大切にしています。</p></section>
+<div class="pg-hero"><p class="eyebrow">System</p><h1>制度を知る</h1><p class="lead">積み重ねた経験が、きちんと報われる。<br>長く続けられるように、会社が支える。</p></div>
+<div class="jnav"><a href="#salary">給与と評価</a><a href="#benefit">手当と福利厚生</a><a href="#license">資格取得と育成</a><a href="#holiday">休日と働き方</a><a href="#numbers">数字で見る</a><a href="#faq">よくある質問</a></div>
+<div id="salary" class="blk"><div class="blk-h"><span class="no">01</span><h2>給与と評価</h2><p>身につけた技能と役割を、きちんと評価する。</p></div><div class="two"><div><p class="sub" style="margin-top:0;">仕事が途切れないから、経験を積み重ねられます。身につけた技能と任される役割が、評価と給与に返ってきます。</p><div style="margin-top:24px;border:1px solid var(--line);padding:24px;"><svg width="100%" height="150" viewBox="0 0 480 150" preserveAspectRatio="none"><rect x="20" y="110" width="70" height="30" fill="#e4e4e4"/><rect x="110" y="90" width="70" height="50" fill="#d6d6d6"/><rect x="200" y="68" width="70" height="72" fill="#c9c9c9"/><rect x="290" y="44" width="70" height="96" fill="#b0b0b0"/><rect x="380" y="18" width="70" height="122" fill="#8a8a8a"/><path d="M40 100 L420 14" stroke="#1a1a1a" stroke-width="2" fill="none"/><polygon points="412,6 430,10 416,22" fill="#1a1a1a"/></svg><p class="note" style="text-align:center;">勤続年数と技能に応じて上がっていくイメージ図</p></div></div><div class="rows"><div><b>給与のしくみ</b><span>勤続年数給＋職務評価給＋各種手当</span></div><div><b>技能手当</b><span>職務評価に応じて月最大4万円（要確認）</span></div><div><b>評価</b><span>年1回（要確認）</span></div><div><b>賞与</b><span>年2回（目標は1回あたり1か月分）</span></div></div></div></div>
+<div id="benefit" class="blk" style="background:var(--gray-1);"><div class="blk-h"><span class="no">02</span><h2>手当と福利厚生</h2><p>家族との暮らしも、会社が支える。</p></div><div class="g4"><div class="bx"><h3>家族手当</h3><p>（要確認）</p></div><div class="bx"><h3>住宅手当</h3><p>（要確認）</p></div><div class="bx"><h3>通勤手当</h3><p>（要確認）</p></div><div class="bx"><h3>退職金・企業年金</h3><p>退職金制度と企業年金制度があります。</p></div><div class="bx"><h3>社会保険</h3><p>各種社会保険完備。</p></div><div class="bx"><h3>健康管理</h3><p>定期健康診断、点呼時の体調確認。</p></div><div class="bx"><h3>作業着・保護具</h3><p>会社から貸与します。</p></div><div class="bx"><h3>社員紹介制度</h3><p>あり。</p></div></div></div>
+<div id="license" class="blk"><div class="blk-h"><span class="no">03</span><h2>資格取得と育成</h2><p>免許も資格も、入ってからで間に合う。</p></div><div class="nums" style="grid-template-columns:repeat(3,1fr);margin-bottom:40px;"><div class="nm"><b>50<small>種類以上</small></b><span>取得を支援している資格</span></div><div class="nm"><b>300<small>名以上</small></b><span>会社の支援で資格を取得した社員（累計）</span></div><div class="nm"><b>2〜3<small>ヶ月</small></b><span>独り立ちまでの目安（中途入社）</span></div></div><div class="g3"><div class="lic"><div class="ph">PHOTO</div><div class="t">大型自動車免許</div></div><div class="lic"><div class="ph">PHOTO</div><div class="t">けん引・大型特殊免許</div></div><div class="lic"><div class="ph">PHOTO</div><div class="t">フォークリフト・玉掛け等</div></div><div class="lic"><div class="ph">PHOTO</div><div class="t">危険物取扱者</div></div><div class="lic"><div class="ph">PHOTO</div><div class="t">自動車整備士</div></div><div class="lic"><div class="ph">PHOTO</div><div class="t">産業廃棄物関連・安全衛生</div></div></div><div class="rows" style="margin-top:40px;"><div><b>支援内容</b><span>取得費用を会社が支援（範囲は要確認）</span></div><div><b>取得までの流れ</b><span>上長と相談／申請／講習・受験／取得後、担当業務へ</span></div><div><b>入社後の育成</b><span>先輩の添乗指導から。毎朝のKY活動と安全教育</span></div></div></div>
+<div id="holiday" class="blk" style="background:var(--gray-1);"><div class="blk-h"><span class="no">04</span><h2>休日と働き方</h2><p>休みを取りながら、長く続けられる。</p></div><div class="nums"><div class="nm"><b>105<small>日</small></b><span>年間休日（拠点により104日）</span></div><div class="nm"><b>57<small>%</small></b><span>有給取得率（2028年に65%目標）</span></div><div class="nm"><b>あり<small></small></b><span>育児休業の取得実績（要確認）</span></div></div><p class="note">勤務時間は職種と拠点で違うため、ここでは書かず募集職種のページで案内する。</p></div>
+<div id="numbers" class="blk"><div class="blk-h"><span class="no">05</span><h2>数字で見る千代田興業</h2><p>長く働ける会社であることを、数字で。</p></div><div class="nums" style="grid-template-columns:repeat(4,1fr);"><div class="nm"><b>11.3<small>年</small></b><span>平均勤続年数</span></div><div class="nm"><b>約9<small>割</small></b><span>未経験で入社した社員（構内物流）</span></div><div class="nm"><b>◯<small>名</small></b><span>従業員数</span></div><div class="nm"><b>◯<small>%</small></b><span>勤続10年以上の社員の割合</span></div></div></div>
+<div class="blk" style="background:var(--gray-1);"><div class="two" style="align-items:center;"><div class="ph" style="height:340px;">PHOTO（社員・家族イベント）</div><div><p class="eyebrow">Culture</p><p class="big" style="font-size:28px;">家族が安心できる会社であるために。</p><p class="sub">ウォーキング大会やBBQ大会など、社員と家族が参加するイベントを続けています。創立記念日には、無事故・永年勤続・改善提案を表彰します。</p></div></div></div>
+<div id="faq" class="blk"><div class="blk-h"><span class="no">FAQ</span><h2>よくある質問</h2><p>制度と働き方について、よくいただく質問です。</p></div><div class="faq"><div><span>Q</span><span>未経験でも応募できますか？</span><span>＋</span></div><div><span>Q</span><span>資格の取得費用は、どこまで会社が負担しますか？</span><span>＋</span></div><div><span>Q</span><span>夜勤や休日出勤はありますか？</span><span>＋</span></div><div><span>Q</span><span>転勤はありますか？</span><span>＋</span></div></div></div>
+<div class="cta"><h2>職種ごとの条件は、募集職種のページで。</h2><a class="b1" href="entry-wf.html">募集職種を見る</a><a class="b2" href="entry-wf.html">エントリー</a></div>
 
-<section>
-  <p class="eyebrow">Numbers</p>
-  <h2>数字で見る千代田興業</h2>
-  <div class="num" style="margin-top:28px;">
-    <div class="fact"><b>◯<small>名</small></b><span>従業員数</span></div>
-    <div class="fact"><b>◯<small>%</small></b><span>勤続10年以上の社員の割合</span></div>
-    <div class="fact"><b>11.3<small>年</small></b><span>平均勤続年数</span></div>
-    <div class="fact"><b>◯<small>日</small></b><span>年間休日</span></div>
-    <div class="fact"><b>◯<small>%</small></b><span>未経験入社の割合</span></div>
-    <div class="fact"><b>300<small>名以上</small></b><span>会社の支援で資格を取得した社員（累計）</span></div>
-    <div class="fact"><b>◯<small>名</small></b><span>直近◯年の新入社員</span></div>
-    <div class="fact"><b>◯<small>日</small></b><span>無事故継続日数</span></div>
-  </div>
-  <p class="body" style="margin-top:16px;color:var(--gray-4);font-size:12px;">※掲載する数字は確認中。平均勤続年数など、長く働ける会社であることが伝わる数字を中心に載せます。</p>
-</section>
-<section style="background:var(--gray-1);">
-  <p class="eyebrow">Benefits</p>
-  <h2>制度・福利厚生</h2>
-  <div class="grid3" style="margin-top:28px;">
-    <div class="val"><b>資格取得支援</b><p>大型免許・フォークリフト・整備士など、業務に必要な資格の取得費用を会社が支援。（要確認）</p></div>
-    <div class="val"><b>安全教育・OJT</b><p>入社後はベテランの添乗教育から。中途入社の場合、独り立ちの目安は2〜3か月。毎朝のKY活動、ヒヤリハット報告、安全パトロール。安全が最重要。</p></div>
-    <div class="val"><b>社員・家族向けイベント・表彰</b><p>ウォーキング大会、BBQ大会など。年に一度、創立記念日には無事故・永年勤続・改善提案を表彰します。</p></div>
-    <div class="val"><b>給与体系・各種手当</b><p>勤続年数給＋職務評価給＋各種手当（家族・住宅・環境手当など）。長く働くことと、仕事の幅を広げることが、給与に反映されます。賞与は年2回（目標は1回あたり1か月分）。</p></div>
-    <div class="val"><b>社会保険・退職金・企業年金</b><p>各種社会保険完備。退職金制度と企業年金制度があります。</p></div>
-    <div class="val"><b>健康管理</b><p>定期健康診断、点呼時の体調確認。</p></div>
-  </div>
-</section>
-<section id="license">
-  <p class="eyebrow">License Support</p>
-  <h2>資格取得支援</h2>
-  <p class="lead2" style="margin-bottom:32px;">未経験で入社した人が、大型車両やタンクローリーを任されるまで。必要な資格の取得を、会社が支援します。対象は50種類以上、これまでに累計300名以上が取得しています。</p>
-  <div class="grid3">
-    <div class="card"><div class="ph c-img" style="height:160px;">PHOTO</div><div class="c-body"><div class="c-en">DRIVER</div><h3>大型自動車免許</h3><p>構内物流・バルク運送のドライバーに必要。取得費用の補助・取得期間中の勤務調整（要確認）。</p></div></div>
-    <div class="card"><div class="ph c-img" style="height:160px;">PHOTO</div><div class="c-body"><div class="c-en">SPECIAL</div><h3>けん引・大型特殊免許</h3><p>トレーラー・ショベルローダーなど特殊車両の運転に必要（要確認）。</p></div></div>
-    <div class="card"><div class="ph c-img" style="height:160px;">PHOTO</div><div class="c-body"><div class="c-en">OPERATION</div><h3>フォークリフト・玉掛け等</h3><p>構内作業・積み下ろしに必要な技能講習（要確認）。</p></div></div>
-    <div class="card"><div class="ph c-img" style="height:160px;">PHOTO</div><div class="c-body"><div class="c-en">HAZMAT</div><h3>危険物取扱者</h3><p>油脂類・廃酸・廃アルカリなどの輸送に関わる資格（要確認）。</p></div></div>
-    <div class="card"><div class="ph c-img" style="height:160px;">PHOTO</div><div class="c-body"><div class="c-en">MAINTENANCE</div><h3>自動車整備士</h3><p>自社修理工場での整備業務。実務経験を積みながらの取得を支援（要確認）。</p></div></div>
-    <div class="card"><div class="ph c-img" style="height:160px;">PHOTO</div><div class="c-body"><div class="c-en">ENVIRONMENT</div><h3>産業廃棄物関連・安全衛生</h3><p>収集運搬や環境整備に関わる講習・資格（要確認）。</p></div></div>
-  </div>
-  <table class="req" style="margin-top:40px;max-width:900px;">
-    <tr><th>支援内容</th><td>取得費用の補助（全額／一部・要確認）、講習期間中の勤務扱い、社内での事前学習</td></tr>
-    <tr><th>対象</th><td>正社員（入社◯ヶ月以降・要確認）</td></tr>
-    <tr><th>取得までの流れ</th><td>上長と相談 → 申請 → 講習・受験 → 取得後、担当業務へ</td></tr>
-  </table>
-  <p class="body" style="margin-top:16px;color:var(--gray-4);font-size:12px;">※支援の範囲は要確認。対象資格の一覧は、受領後に掲載する。</p>
-</section>
-<section>
-  <p class="eyebrow">Culture</p>
-  <div class="grid2">
-    <div class="ph" style="height:400px;">PHOTO（社員・家族イベント）</div>
-    <div><h2>家族が安心できる会社であるために。<br>社員の幸せを追求する。</h2><p class="lead2">困ったときに、困っていると言える。気づいたことを、その場で伝えられる。当たり前のようで、続けるのは難しいことです。創業以来変わらない「社員の幸せを追求する」という考え方が、安全を守り、技術をつなぐ現場をつくっています。</p><a class="btnline" href="../corporate/culture-wf.html" style="margin-top:28px;">組織風土（コーポレートサイト） <svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#1a1a1a" stroke-width="1.5"/></svg></a></div>
-  </div>
-</section>
-<section style="background:var(--gray-1);">
-  <p class="eyebrow" id="faq">FAQ</p>
-  <h2>よくある質問</h2>
-  <div class="faq" style="margin-top:28px;">
-    <div class="q"><span>Q</span><span>未経験でも応募できますか？</span><span>＋</span></div><div class="a">はい。ドライバー職も、入社後に大型免許の取得を支援しています。</div>
-    <div class="q"><span>Q</span><span>製鉄所の構内で働くとは、どういうことですか？</span><span>＋</span></div><div class="a">一般道路とは異なる、構内専用のルールで運行します。入社後の安全教育と同乗OJTで身につけます。</div>
-    <div class="q"><span>Q</span><span>勤務地はどこですか？</span><span>＋</span></div><div class="a">川崎・千葉・君津・羽田の各事業所。職種により異なります。</div>
-    <div class="q"><span>Q</span><span>製鉄所の構内は、危なくないですか？</span><span>＋</span></div><div class="a">構内専用のルールと、毎朝のKY活動・安全パトロールで安全を守っています。入社後は安全教育と同乗OJTから始めます。（要確認）</div>
-    <div class="q"><span>Q</span><span>夜勤や休日出勤はありますか？</span><span>＋</span></div><div class="a">職種・拠点により異なります。（要確認）</div>
-    <div class="q"><span>Q</span><span>体力に自信がなくても続けられますか？</span><span>＋</span></div><div class="a">車両や機械を使う作業が中心です。職種ごとの実態を確認のうえ記載します。（要確認）</div>
-    <div class="q"><span>Q</span><span>年齢制限はありますか？</span><span>＋</span></div><div class="a">（要確認）</div>
-  </div>
-</section>
-<section><p class="eyebrow">Other</p><div class="other" style="grid-template-columns:repeat(3,1fr);"><a class="oth blk" href="work-wf.html"><div class="shade"></div><div class="inner"><div class="en">Work</div><div class="jp">仕事を知る</div></div><span class="cirw"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#fff" stroke-width="1.5"/></svg></span></a><a class="oth blk" href="people-wf.html"><div class="shade"></div><div class="inner"><div class="en">People</div><div class="jp">人を知る</div></div><span class="cirw"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#fff" stroke-width="1.5"/></svg></span></a><a class="oth blk" href="entry-wf.html"><div class="shade"></div><div class="inner"><div class="en">Entry</div><div class="jp">募集職種・エントリー</div></div><span class="cirw"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#fff" stroke-width="1.5"/></svg></span></a></div></section>
-<div class="entrybar"><div><b>エントリー</b><span>未経験の方も歓迎。まずは話を聞いてみたい、でも構いません。</span></div><a href="entry-wf.html">募集職種を見る</a></div>
 <div class="ft">
   <div class="cols">
     <div><img src="../assets/logo.png" alt="千代田興業株式会社" style="height:40px;width:auto;display:block;"><div class="co" style="margin-top:14px;"><b style="margin-bottom:4px;">千代田興業株式会社 採用サイト</b>〒210-0013<br>神奈川県川崎市川崎区新川通10-8<br>TEL 044-244-4101</div></div>
-    <div><b>採用サイト</b><a href="work-wf.html">仕事を知る</a><a href="people-wf.html">人を知る（CHIYODA WAY）</a><a href="environment-wf.html">環境を知る</a><a href="entry-wf.html">募集職種・エントリー</a></div>
+    <div><b>採用サイト</b><a href="work-wf.html">仕事を知る</a><a href="people-wf.html">人を知る（CHIYODA WAY）</a><a href="environment-wf.html">制度を知る</a><a href="entry-wf.html">募集職種・エントリー</a></div>
     <div><b>コーポレートサイト</b><a href="../corporate/company-wf.html">企業情報</a><a href="../corporate/business-wf.html">事業紹介</a><a href="../corporate/culture-wf.html">組織風土</a><a href="../corporate/news-wf.html">ROAD TO 100th</a></div>
     <div><b>お問い合わせ</b><a href="entry-wf.html">採用に関するお問い合わせ</a><a href="../corporate/contact-wf.html">お問い合わせ（コーポレート）</a></div>
     <div></div>
