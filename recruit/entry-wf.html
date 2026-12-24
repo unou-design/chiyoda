@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="UTF-8">
-<meta name="robots" content="noindex,nofollow"><title>募集要項・エントリー — 千代田興業 採用サイト WF</title>
+<meta name="robots" content="noindex,nofollow"><title>募集要項 — 千代田興業 採用サイト WF</title>
 <style>
 /* UNOU WF base styles — 1440px fixed, achromatic, real-DOM (Figma import safe) */
 :root{--ink:#1a1a1a;--gray-1:#f5f5f5;--gray-2:#e4e4e4;--gray-3:#c9c9c9;--gray-4:#8a8a8a;--line:#d0d0d0;--dark:#3a3a3a;}
@@ -212,78 +212,151 @@
   .prof .ph{height:520px;}
   .prof .nm{font-size:30px;font-weight:700;margin:8px 0;}
   .prof .meta{font-size:13px;color:var(--gray-4);letter-spacing:.06em;}
-</style></head><body>
+
+  .kvb{width:1440px;height:720px;background:var(--gray-3);border-bottom:1px solid var(--line);position:relative;overflow:hidden;}
+  .kvb .shade{position:absolute;left:0;top:0;bottom:0;width:58%;background:rgba(20,20,20,.6);}
+  .kvb .copy{position:absolute;left:120px;top:250px;color:#fff;}
+  .kvb .copy h1{font-size:68px;line-height:1.45;color:#fff;letter-spacing:.04em;}
+  .kvb .copy p{font-size:18px;line-height:2;color:#e6e6e6;margin-top:36px;max-width:640px;}
+  .kvb .strip{position:absolute;left:0;right:0;bottom:0;height:150px;background:#fff;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);}
+  .kvb .strip div{border-right:1px solid var(--line);padding:30px 32px;}
+  .kvb .strip div:last-child{border-right:none;}
+  .kvb .strip span{display:block;font-size:12px;color:var(--gray-4);letter-spacing:.08em;}
+  .kvb .strip b{font-size:38px;font-weight:700;line-height:1.3;}
+  .kvb .strip b small{font-size:15px;margin-left:3px;}
+  .reason{display:grid;grid-template-columns:120px 1fr 520px;gap:48px;align-items:center;border-top:1px solid var(--ink);padding:44px 0;}
+  .reason .n{font-size:64px;font-weight:700;line-height:1;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;}
+  .reason h3{font-size:30px;line-height:1.5;margin-bottom:12px;}
+  .reason p{font-size:15px;line-height:2;color:#333;}
+  .reason .ph{height:260px;}
+  .door{border:1px solid var(--ink);background:#fff;display:block;}
+  .door .ph{height:300px;border:none;border-bottom:1px dashed var(--gray-3);}
+  .door .b{padding:28px 28px 30px;}
+  .door h3{font-size:26px;margin:4px 0 10px;}
+  .door p{font-size:13.5px;line-height:1.9;color:#444;}
+  .door dl{display:grid;grid-template-columns:84px 1fr;border-top:1px solid var(--line);margin-top:18px;}
+  .door dt,.door dd{font-size:13px;padding:10px 0;border-bottom:1px solid var(--line);}
+  .door dt{color:var(--gray-4);font-weight:600;}
+  .door dd{font-weight:700;}
+  .cmp{width:100%;border-collapse:collapse;table-layout:fixed;}
+  .cmp th,.cmp td{border-bottom:1px solid var(--line);padding:20px 20px;text-align:left;font-size:14.5px;line-height:1.9;vertical-align:top;}
+  .cmp thead th{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);font-size:13px;letter-spacing:.06em;}
+  .cmp tbody th{color:var(--gray-4);font-weight:600;font-size:13px;}
+  .cmp td.me{background:var(--gray-1);font-weight:700;}
+  .road{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);}
+  .road div{padding:28px 22px;border-right:1px solid var(--line);}
+  .road div:last-child{border-right:none;}
+  .road .t{font-size:12px;letter-spacing:.12em;color:var(--gray-4);font-weight:600;}
+  .road b{display:block;font-size:18px;margin:6px 0 8px;}
+  .road p{font-size:13px;line-height:1.8;color:#444;}
+  .voice{border:1px solid var(--line);background:#fff;display:block;}
+  .voice .ph{height:340px;border:none;border-bottom:1px dashed var(--gray-3);}
+  .voice .b{padding:24px 26px 28px;}
+  .voice .q{font-size:19px;font-weight:700;line-height:1.7;}
+  .voice .m{font-size:12px;color:var(--gray-4);letter-spacing:.06em;margin-top:12px;}
+
+  .why{border-top:1px solid var(--ink);padding:26px 0 0;}
+  .why .n{font-size:13px;letter-spacing:.14em;color:var(--gray-4);font-weight:600;}
+  .why h3{font-size:22px;line-height:1.6;margin:6px 0 10px;}
+  .why p{font-size:14px;line-height:1.95;color:#333;}
+  .stepx{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--ink);background:#fff;}
+  .stepx .c{padding:26px 22px 24px;border-right:1px solid var(--line);}
+  .stepx .c:last-child{border-right:none;}
+  .stepx .t{font-size:12px;letter-spacing:.12em;color:var(--gray-4);font-weight:600;}
+  .stepx b.h{display:block;font-size:19px;margin:6px 0 8px;}
+  .stepx p{font-size:13px;line-height:1.8;color:#444;min-height:72px;}
+  .stepx .pay{border-top:1px solid var(--line);margin-top:14px;padding-top:12px;}
+  .stepx .pay span{display:block;font-size:11px;color:var(--gray-4);letter-spacing:.06em;}
+  .stepx .pay b{font-size:24px;font-weight:700;}
+  .stepx .pay b small{font-size:12px;margin-left:2px;}
+  .sys{border:1px solid var(--line);background:#fff;padding:26px 26px 24px;}
+  .sys h3{font-size:19px;margin:4px 0 12px;}
+  .sys .r{display:grid;grid-template-columns:1fr auto;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px;}
+  .sys .r span{font-size:12px;color:var(--gray-4);}
+</style>
+<style>
+.pg-hero{padding:64px 120px 56px;background:var(--gray-1);}
+.pg-hero h1{font-size:44px;line-height:1.3;}
+.pg-hero .lead{font-size:16px;color:#333;margin-top:16px;}
+.jnav{display:flex;padding:0 120px;border-bottom:1px solid var(--line);background:#fff;}
+.jnav a{font-size:15px;font-weight:600;padding:20px 32px 20px 0;margin-right:8px;}
+.grp{padding:80px 120px;}
+.grp-h{margin-bottom:36px;padding-bottom:24px;border-bottom:1px solid var(--ink);}
+.grp-h .eyebrow{margin-bottom:8px;}
+.grp-row{display:flex;align-items:flex-end;gap:32px;}
+.grp-t{font-size:32px;line-height:1.3;margin:0;}
+.grp-c{font-size:16px;color:#333;padding-bottom:4px;}
+.jgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+.jc{display:block;border:1px solid var(--line);background:#fff;}
+.jc-b{padding:24px 26px 26px;}
+.jc-loc{font-size:12px;color:var(--gray-4);letter-spacing:.04em;}
+.jc-n{font-size:22px;margin:4px 0 14px;}
+.jc-pt{list-style:none;border-top:1px solid var(--line);}
+.jc-pt li{font-size:14px;color:#333;line-height:1.7;padding:10px 0;border-bottom:1px solid var(--line);}
+.jc-more{display:flex;align-items:center;justify-content:flex-end;gap:10px;font-size:13px;font-weight:600;margin-top:18px;}
+.cta{background:var(--dark);color:#fff;padding:72px 120px;display:grid;grid-template-columns:1fr auto auto;gap:20px;align-items:center;}
+.cta h2{color:#fff;margin:0;font-size:28px;}
+.cta .b1{border:1px solid #fff;color:#fff;padding:16px 36px;font-size:14px;font-weight:600;}
+.cta .b2{background:#fff;color:var(--ink);padding:16px 36px;font-size:14px;font-weight:600;}
+/* entry list */
+.el{border-top:1px solid var(--ink);}
+.el a{display:grid;grid-template-columns:280px 1fr 200px 220px 24px;gap:24px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line);}
+.el .n{font-size:18px;font-weight:700;}
+.el .m{font-size:14px;color:#444;}
+.el .s{font-size:12px;color:var(--gray-4);}
+/* entry detail */
+.jd-hero{display:grid;grid-template-columns:1fr 600px;gap:64px;align-items:center;padding:56px 120px 64px;background:var(--gray-1);}
+.jd-hero h1{font-size:44px;line-height:1.3;margin:4px 0 16px;}
+.jd-hero .catch{font-size:20px;font-weight:700;line-height:1.7;}
+.jd-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;}
+.jd-chips span{font-size:13px;background:#fff;border:1px solid var(--line);padding:4px 12px;}
+.jd-hero .btn2{display:inline-flex;align-items:center;gap:12px;background:var(--dark);color:#fff;font-size:14px;font-weight:600;padding:16px 40px;margin-top:32px;}
+.sec{padding:80px 120px;}
+.sec-h{font-size:30px;line-height:1.4;margin-bottom:32px;padding-bottom:20px;border-bottom:1px solid var(--ink);}
+.work{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;}
+.work p{font-size:16px;color:#333;line-height:2.1;}
+.pts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px;}
+.pt{border:1px solid var(--line);background:#fff;padding:28px 28px 30px;}
+.pt b{display:block;font-size:12px;color:var(--gray-4);letter-spacing:.1em;}
+.pt h3{font-size:18px;margin:6px 0 8px;}
+.pt p{font-size:14px;color:#444;line-height:1.9;}
+.day{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.day div{padding:22px 20px;border-right:1px solid var(--line);}
+.day div:last-child{border-right:none;}
+.day b{font-size:20px;font-weight:700;display:block;}
+.day span{font-size:13px;color:#444;}
+.var{margin-bottom:56px;}
+.var:last-child{margin-bottom:0;}
+.var h3{font-size:20px;margin-bottom:6px;}
+.var .vsub{font-size:13px;color:var(--gray-4);margin-bottom:16px;}
+table.req{width:100%;border-collapse:collapse;border-top:1px solid var(--ink);}
+table.req th{width:220px;text-align:left;font-size:14px;font-weight:700;padding:20px 24px;background:var(--gray-1);border-bottom:1px solid var(--line);vertical-align:top;}
+table.req td{font-size:15px;color:#333;padding:20px 24px;border-bottom:1px solid var(--line);line-height:1.9;}
+.flow{display:flex;gap:0;}
+.flow div{flex:1;border:1px solid var(--line);background:#fff;padding:24px;position:relative;}
+.flow div+div{border-left:none;}
+.flow b{font-size:12px;color:var(--gray-4);letter-spacing:.1em;display:block;}
+.flow h3{font-size:17px;margin:4px 0 6px;}
+.flow p{font-size:13px;color:#444;line-height:1.8;}
+.jc-veh{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;align-items:center;}
+.jc-vh{font-size:11px;color:var(--gray-4);margin-right:4px;width:100%;}
+.vl{font-size:12px;color:#444;background:#fff;border:1px solid var(--line);padding:3px 10px;line-height:1.6;}
+.vsec{margin-top:48px;}
+.vsec h3{font-size:18px;margin-bottom:14px;}
+.vls{display:flex;flex-wrap:wrap;gap:8px;}
+.vls .vl{font-size:14px;padding:6px 14px;}
+.others{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
+.others a{display:grid;grid-template-columns:1fr 20px;align-items:center;border:1px solid var(--line);background:#fff;padding:18px 20px;font-size:15px;font-weight:700;}
+</style>
+</head><body>
 <div class="hd">
-  <a class="logo" href="index-wf.html"><img src="../assets/logo.png" alt="千代田興業株式会社" style="height:44px;width:auto;display:block;"><span class="rc">RECRUIT</span></a>
-  <nav><a href="index-wf.html#company">会社を知る</a><a href="work-wf.html">仕事を知る</a><a href="people-wf.html">人を知る</a><a href="environment-wf.html">環境を知る</a><a href="entry-wf.html" class="on">募集要項</a></nav>
+  <a class="logo" href="index-b-wf.html"><img src="../assets/logo.png" alt="千代田興業株式会社" style="height:44px;width:auto;display:block;"><span class="rc">RECRUIT</span></a>
+  <nav><a href="index-b-wf.html#about">会社を知る</a><a href="work-wf.html">仕事を知る</a><a href="people-wf.html">人を知る</a><a href="environment-wf.html">制度を知る</a><a class="on" href="entry-wf.html">募集要項</a></nav>
   <a class="btn" href="entry-wf.html">エントリー</a>
 </div>
-<section class="hero"><p class="crumb">RECRUIT TOP &nbsp;/&nbsp; 募集要項・エントリー</p><h1>募集要項・エントリー</h1><p class="lead" style="max-width:900px;">現在募集中の職種と条件です。応募の前に、現場見学や同乗体験もできます。「まずは話を聞いてみたい」というご連絡も歓迎します。</p></section>
-<section style="background:var(--gray-1);">
-  <div style="display:grid;grid-template-columns:420px 1fr;gap:72px;align-items:start;">
-    <div>
-      <p class="eyebrow">Who We Want</p>
-      <h2 style="font-size:32px;line-height:1.5;">派手さより、<br>確実さを選ぶ人。</h2>
-      <p class="lead2" style="margin-top:16px;">経験や資格よりも、仕事への向き合い方を大切にしています。千代田興業で長く活躍している人には、3つの共通点があります。</p>
-    </div>
-    <div style="border-top:1px solid var(--ink);">
-      <div style="display:grid;grid-template-columns:56px 1fr;gap:20px;padding:24px 0;border-bottom:1px solid var(--line);"><div class="c-en" style="font-size:14px;">01</div><div><h3 style="font-size:19px;margin-bottom:6px;">誠実に、やり切る</h3><p style="font-size:13px;line-height:1.9;color:#444;">当たり前のことを、当たり前に、毎日やり切る。頼まれた仕事を最後まで確実に仕上げる人。</p></div></div>
-      <div style="display:grid;grid-template-columns:56px 1fr;gap:20px;padding:24px 0;border-bottom:1px solid var(--line);"><div class="c-en" style="font-size:14px;">02</div><div><h3 style="font-size:19px;margin-bottom:6px;">人を大切にする</h3><p style="font-size:13px;line-height:1.9;color:#444;">一緒に働く仲間や、次に仕事を受け取る人のことを考えて動ける人。</p></div></div>
-      <div style="display:grid;grid-template-columns:56px 1fr;gap:20px;padding:24px 0;border-bottom:1px solid var(--line);"><div class="c-en" style="font-size:14px;">03</div><div><h3 style="font-size:19px;margin-bottom:6px;">役に立つことを喜べる</h3><p style="font-size:13px;line-height:1.9;color:#444;">目立たなくても、誰かの毎日を支えていることにやりがいを感じられる人。</p></div></div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div style="border:1px solid var(--ink);background:var(--gray-1);padding:24px 32px 28px;margin-bottom:32px;">
-    <div style="font-size:16px;font-weight:700;margin-bottom:6px;">条件で絞り込む</div>
-<div style="display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line);"><div style="font-size:13px;font-weight:700;padding-top:8px;">職種</div><div style="display:flex;flex-wrap:wrap;gap:8px;"><span style="display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;padding:8px 14px;font-size:13px;"><span style="width:14px;height:14px;border:1px solid var(--gray-4);display:inline-block;"></span>構内ドライバー</span><span style="display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;padding:8px 14px;font-size:13px;"><span style="width:14px;height:14px;border:1px solid var(--gray-4);display:inline-block;"></span>食品原料ドライバー</span><span style="display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;padding:8px 14px;font-size:13px;"><span style="width:14px;height:14px;border:1px solid var(--gray-4);display:inline-block;"></span>清掃車ドライバー</span><span style="display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;padding:8px 14px;font-size:13px;"><span style="width:14px;height:14px;border:1px solid var(--gray-4);display:inline-block;"></span>清掃スタッフ</span><span style="display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;padding:8px 14px;font-size:13px;"><span style="width:14px;height:14px;border:1px solid var(--gray-4);display:inline-block;"></span>パーキング運営</span><span style="display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;padding:8px 14px;font-size:13px;"><span style="width:14px;height:14px;border:1px solid var(--gray-4);display:inline-block;"></span>整備士</span><span style="display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;padding:8px 14px;font-size:13px;"><span style="width:14px;height:14px;border:1px solid var(--gray-4);display:inline-block;"></span>事務</span></div></div><div style="display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line);"><div style="font-size:13px;font-weight:700;padding-top:8px;">勤務地</div><div style="display:flex;flex-wrap:wrap;gap:8px;"><span style="display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;padding:8px 14px;font-size:13px;"><span style="width:14px;height:14px;border:1px solid var(--gray-4);display:inline-block;"></span>川崎（本社・扇島・浮島）</span><span style="display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;padding:8px 14px;font-size:13px;"><span style="width:14px;height:14px;border:1px solid var(--gray-4);display:inline-block;"></span>千葉</span><span style="display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;padding:8px 14px;font-size:13px;"><span style="width:14px;height:14px;border:1px solid var(--gray-4);display:inline-block;"></span>君津</span><span style="display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;padding:8px 14px;font-size:13px;"><span style="width:14px;height:14px;border:1px solid var(--gray-4);display:inline-block;"></span>柏</span><span style="display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;padding:8px 14px;font-size:13px;"><span style="width:14px;height:14px;border:1px solid var(--gray-4);display:inline-block;"></span>羽田</span></div></div><div style="display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line);"><div style="font-size:13px;font-weight:700;padding-top:8px;">経験・免許</div><div style="display:flex;flex-wrap:wrap;gap:8px;"><span style="display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;padding:8px 14px;font-size:13px;"><span style="width:14px;height:14px;border:1px solid var(--gray-4);display:inline-block;"></span>未経験可</span><span style="display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;padding:8px 14px;font-size:13px;"><span style="width:14px;height:14px;border:1px solid var(--gray-4);display:inline-block;"></span>普通免許で応募可</span><span style="display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;padding:8px 14px;font-size:13px;"><span style="width:14px;height:14px;border:1px solid var(--gray-4);display:inline-block;"></span>大型免許が必要</span><span style="display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;padding:8px 14px;font-size:13px;"><span style="width:14px;height:14px;border:1px solid var(--gray-4);display:inline-block;"></span>免許の取得支援あり</span></div></div>    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:20px;"><span style="font-size:13px;color:var(--gray-4);">該当する求人：15件（求人の内訳は要確認）</span><span style="border:1px solid var(--ink);background:var(--ink);color:#fff;padding:12px 40px;font-size:14px;font-weight:700;">この条件で探す</span></div>
-  </div>
-  <div class="tabs"><a href="#j0">ドライバー・オペレーター</a><a href="#j1">環境整備・現場作業スタッフ</a><a href="#j2">整備士</a><a href="#j3">パーキングスタッフ</a><a href="#j4">事務・管理部門</a></div>
-  <div style="margin-bottom:48px;"><h3 style="font-size:20px;margin-bottom:16px;">ドライバー・オペレーター</h3><table class="req">
-<tr><th>仕事内容</th><td>製鉄所構内での運搬、タンクローリーによる液体食品原料の輸送、産業廃棄物の収集運搬。お客様の現場に合わせて設計した大型・特殊車両を運転します。</td></tr><tr><th>勤務地</th><td>川崎・千葉・君津（要確認）</td></tr><tr><th>応募資格</th><td>要大型免許（入社後取得支援あり）</td></tr><tr><th>雇用形態</th><td>正社員（要確認）</td></tr><tr><th>給与</th><td>月給◯◯万円〜（要確認）</td></tr><tr><th>勤務時間</th><td>◯:00〜◯:00（要確認）</td></tr><tr><th>休日・休暇</th><td>年間休日◯日、有給休暇、慶弔休暇 ほか（要確認）</td></tr></table></div><div style="margin-bottom:48px;"><h3 style="font-size:20px;margin-bottom:16px;">環境整備・現場作業スタッフ</h3><table class="req">
-<tr><th>仕事内容</th><td>製鉄所や発電所、まちの道路・下水の清掃とメンテナンス。強力吸引車などの専用車両を使い、現場ごとの手順を身につけて、安全に確実に作業を積み重ねます。</td></tr><tr><th>勤務地</th><td>川崎・千葉（要確認）</td></tr><tr><th>応募資格</th><td>未経験可</td></tr><tr><th>雇用形態</th><td>正社員（要確認）</td></tr><tr><th>給与</th><td>月給◯◯万円〜（要確認）</td></tr><tr><th>勤務時間</th><td>◯:00〜◯:00（要確認）</td></tr><tr><th>休日・休暇</th><td>年間休日◯日、有給休暇、慶弔休暇 ほか（要確認）</td></tr></table></div><div style="margin-bottom:48px;"><h3 style="font-size:20px;margin-bottom:16px;">整備士</h3><table class="req">
-<tr><th>仕事内容</th><td>自社の整備工場で、大型・特殊車両の点検・整備・修理を行います。現場の声を聞いて車両を改善していく、千代田の強みを支える仕事です。</td></tr><tr><th>勤務地</th><td>川崎・千葉（要確認）</td></tr><tr><th>応募資格</th><td>要整備士資格 or 実務経験</td></tr><tr><th>雇用形態</th><td>正社員（要確認）</td></tr><tr><th>給与</th><td>月給◯◯万円〜（要確認）</td></tr><tr><th>勤務時間</th><td>◯:00〜◯:00（要確認）</td></tr><tr><th>休日・休暇</th><td>年間休日◯日、有給休暇、慶弔休暇 ほか（要確認）</td></tr></table></div><div style="margin-bottom:48px;"><h3 style="font-size:20px;margin-bottom:16px;">パーキングスタッフ</h3><table class="req">
-<tr><th>仕事内容</th><td>羽田空港を利用するお客様の車をお預かりし、駐車場内での移動と送迎を担当します。毎日いろいろな車に触れられる、車と運転が好きな人に向いた仕事です。</td></tr><tr><th>勤務地</th><td>羽田（要確認）</td></tr><tr><th>応募資格</th><td>要普通免許。日常的に運転している方（業界未経験可・要確認）</td></tr><tr><th>雇用形態</th><td>正社員（要確認）</td></tr><tr><th>給与</th><td>月給◯◯万円〜（要確認）</td></tr><tr><th>勤務時間</th><td>◯:00〜◯:00（要確認）</td></tr><tr><th>休日・休暇</th><td>年間休日◯日、有給休暇、慶弔休暇 ほか（要確認）</td></tr></table></div><div style="margin-bottom:48px;"><h3 style="font-size:20px;margin-bottom:16px;">事務・管理部門</h3><table class="req">
-<tr><th>仕事内容</th><td>配車、経理、総務、人事など。現場を後ろから支える仕事です。</td></tr><tr><th>勤務地</th><td>川崎本社・各事業所（要確認）</td></tr><tr><th>応募資格</th><td>未経験可</td></tr><tr><th>雇用形態</th><td>正社員（要確認）</td></tr><tr><th>給与</th><td>月給◯◯万円〜（要確認）</td></tr><tr><th>勤務時間</th><td>◯:00〜◯:00（要確認）</td></tr><tr><th>休日・休暇</th><td>年間休日◯日、有給休暇、慶弔休暇 ほか（要確認）</td></tr></table></div>
-</section>
-<section style="background:var(--gray-1);">
-  <p class="eyebrow">Process</p>
-  <h2>選考の流れ</h2>
-  <div class="flow" style="max-width:1100px;">
-    <div class="box">エントリー<small>フォーム／電話</small></div><div class="arr"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#1a1a1a" stroke-width="1.5"/></svg></div>
-    <div class="box" style="border-style:dashed;">現場見学・同乗体験<small>希望者のみ・応募前でも可（要確認）</small></div><div class="arr"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#1a1a1a" stroke-width="1.5"/></svg></div>
-    <div class="box">面接<small>1〜2回</small></div><div class="arr"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#1a1a1a" stroke-width="1.5"/></svg></div>
-    <div class="box">内定<small></small></div><div class="arr"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#1a1a1a" stroke-width="1.5"/></svg></div>
-    <div class="box">入社<small>安全教育からスタート</small></div>
-  </div>
-</section>
-<section>
-  <div class="grid2" style="align-items:start;">
-    <div class="form">
-      <p class="eyebrow">Entry Form</p>
-      <div class="row"><label>希望職種<small>必須</small></label><div class="sel"><span>選択してください</span><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#1a1a1a" stroke-width="1.5"/></svg></div></div>
-      <div class="row"><label>お名前<small>必須</small></label><div class="in"></div></div>
-            <div class="row"><label>メールアドレス<small>必須</small></label><div class="in"></div></div>
-      <div class="row"><label>電話番号<small>必須</small></label><div class="in"></div></div>
-      <div class="row"><label>希望勤務地</label><div class="sel"><span>選択してください</span><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#1a1a1a" stroke-width="1.5"/></svg></div></div>
-      <div class="row"><label>保有資格・免許</label><div class="in"></div></div>
-      <div class="row chk"><i></i><span>現場見学・同乗体験を希望する</span></div>
-      <div class="row"><label>紹介者のお名前（社員の紹介の場合・任意）</label><div class="in"></div></div>
-      <div class="row"><label>メッセージ（任意）</label><div class="ta"></div></div>
-      <div class="row chk"><i></i><span><a href="../corporate/privacy-wf.html" style="text-decoration:underline;">プライバシーポリシー</a>に同意する</span></div>
-      <div class="submit">入力内容を確認する</div>
-    </div>
-    <div>
-      <p class="eyebrow">Tel</p>
-      <h2>お電話でのご応募・ご相談</h2>
-      <p style="font-size:34px;font-weight:700;letter-spacing:.04em;">044-244-4101</p>
-      <p class="body">採用担当宛　受付時間：平日 ◯:00〜◯:00（要確認）</p>
-      <div style="margin-top:40px;"><p class="eyebrow">Other</p><p class="body">求人媒体（Indeed等）からもご応募いただけます。（掲載先は要確認）</p></div>
-    </div>
-  </div>
-</section>
-<section><p class="eyebrow">Other</p><div class="other" style="grid-template-columns:repeat(3,1fr);"><a class="oth blk" href="work-wf.html"><div class="shade"></div><div class="inner"><div class="en">Work</div><div class="jp">仕事を知る</div></div><span class="cirw"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#fff" stroke-width="1.5"/></svg></span></a><a class="oth blk" href="people-wf.html"><div class="shade"></div><div class="inner"><div class="en">People</div><div class="jp">人を知る</div></div><span class="cirw"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#fff" stroke-width="1.5"/></svg></span></a><a class="oth blk" href="environment-wf.html"><div class="shade"></div><div class="inner"><div class="en">Environment</div><div class="jp">環境を知る</div></div><span class="cirw"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 7h9M7 3l4 4-4 4" fill="none" stroke="#fff" stroke-width="1.5"/></svg></span></a></div></section>
+<div class="pg-hero"><p class="eyebrow">Recruit</p><h1>募集要項</h1><p class="lead">いま募集している職種です。職種ごとに、仕事内容と条件をまとめています。</p></div>
+<section style="padding-top:24px;"><h2 style="font-size:20px;margin:48px 0 12px;">ドライバー</h2><div class="el"><a href="entry-driver-yard-wf.html"><div><div class="s">YARD DRIVER</div><div class="n">構内ドライバー</div></div><div class="m">千葉・扇島</div><div class="m">正社員｜求人3件</div><div class="m">月給25万〜</div><span><svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 8h11" stroke="#1a1a1a" stroke-width="1.5"/><polygon points="10,4.5 14,8 10,11.5" fill="#1a1a1a"/></svg></span></a><a href="entry-driver-food-wf.html"><div><div class="s">FOOD MATERIAL DRIVER</div><div class="n">食品原料ドライバー</div></div><div class="m">浮島・松戸</div><div class="m">正社員｜求人4件</div><div class="m">月給38万〜</div><span><svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 8h11" stroke="#1a1a1a" stroke-width="1.5"/><polygon points="10,4.5 14,8 10,11.5" fill="#1a1a1a"/></svg></span></a><a href="entry-driver-shuttle-wf.html"><div><div class="s">SHUTTLE DRIVER</div><div class="n">送迎ドライバー</div></div><div class="m">浮島（エイトパーキング）</div><div class="m">アルバイト｜求人1件</div><div class="m">時給1,300〜1,500円</div><span><svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 8h11" stroke="#1a1a1a" stroke-width="1.5"/><polygon points="10,4.5 14,8 10,11.5" fill="#1a1a1a"/></svg></span></a></div><h2 style="font-size:20px;margin:48px 0 12px;">清掃スタッフ</h2><div class="el"><a href="entry-yard-staff-wf.html"><div><div class="s">PLANT WORK STAFF</div><div class="n">構内作業スタッフ</div></div><div class="m">扇島・君津</div><div class="m">正社員｜求人2件</div><div class="m">月給25万〜</div><span><svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 8h11" stroke="#1a1a1a" stroke-width="1.5"/><polygon points="10,4.5 14,8 10,11.5" fill="#1a1a1a"/></svg></span></a><a href="entry-maintenance-wf.html"><div><div class="s">EQUIPMENT MAINTENANCE</div><div class="n">設備保全スタッフ</div></div><div class="m">君津</div><div class="m">正社員｜求人1件</div><div class="m">月給27万〜33.5万円</div><span><svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 8h11" stroke="#1a1a1a" stroke-width="1.5"/><polygon points="10,4.5 14,8 10,11.5" fill="#1a1a1a"/></svg></span></a></div><h2 style="font-size:20px;margin:48px 0 12px;">接客スタッフ</h2><div class="el"><a href="entry-reception-wf.html"><div><div class="s">RECEPTION</div><div class="n">受付スタッフ</div></div><div class="m">浮島（エイトパーキング）</div><div class="m">正社員｜求人1件</div><div class="m">月給27.2万〜31.6万円</div><span><svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 8h11" stroke="#1a1a1a" stroke-width="1.5"/><polygon points="10,4.5 14,8 10,11.5" fill="#1a1a1a"/></svg></span></a><a href="entry-office-wf.html"><div><div class="s">OFFICE STAFF</div><div class="n">運営事務</div></div><div class="m">浮島（エイトパーキング）</div><div class="m">正社員｜求人1件</div><div class="m">月給27.2万〜31.6万円</div><span><svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 8h11" stroke="#1a1a1a" stroke-width="1.5"/><polygon points="10,4.5 14,8 10,11.5" fill="#1a1a1a"/></svg></span></a></div><h2 style="font-size:20px;margin:48px 0 12px;">整備士</h2><div class="el"><a href="entry-mechanic-wf.html"><div><div class="s">MECHANIC</div><div class="n">特殊車両の整備士</div></div><div class="m">千葉</div><div class="m">正社員｜求人2件</div><div class="m">月給28万〜</div><span><svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 8h11" stroke="#1a1a1a" stroke-width="1.5"/><polygon points="10,4.5 14,8 10,11.5" fill="#1a1a1a"/></svg></span></a></div></section>
+<div class="cta"><h2>まずは話を聞いてみたい方も、お気軽に。</h2><a class="b1" href="work-wf.html">仕事を知る</a><a class="b2" href="entry-wf.html#form">エントリー</a></div>
 <div class="ft">
   <div class="cols">
     <div><img src="../assets/logo.png" alt="千代田興業株式会社" style="height:40px;width:auto;display:block;"><div class="co" style="margin-top:14px;"><b style="margin-bottom:4px;">千代田興業株式会社 採用サイト</b>〒210-0013<br>神奈川県川崎市川崎区新川通10-8<br>TEL 044-244-4101</div></div>
