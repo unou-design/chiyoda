@@ -2,84 +2,118 @@
 <html lang="ja"><head><meta charset="UTF-8"><meta name="robots" content="noindex,nofollow"><title>スケジュール（更新版）</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#1E3A5F;--navy2:#2A3A4D;--blue:#2F6FD1;--gray:#6B7280;--line:#D6DAE0;--card:#F5F6F8;--green:#2E7D32;}
+:root{--navy:#1E3A5F;--navy2:#2A3A4D;--blue:#2F6FD1;--gray:#6B7280;--line:#D6DAE0;--card:#F5F6F8;--green:#2E7D32;--orange:#E8833A;--hol:#F9DCD6;--holtx:#B3261E;}
 *{box-sizing:border-box;margin:0;padding:0}
 html{width:100%}body{background:#e9ebee;font-family:"Noto Sans JP",sans-serif;color:#1F2933;padding:24px}
-.slide{width:1280px;height:720px;background:#fff;margin:0 auto;position:relative;padding:48px 52px}
-h1{font-size:30px;font-weight:700;letter-spacing:.04em}
-.lead{font-size:13.5px;color:var(--gray);margin-top:12px;letter-spacing:.03em}
-.gantt{position:relative;margin-top:20px;display:grid;grid-template-columns:52px 230px repeat(26,34px);grid-auto-rows:25px;font-size:11.5px}
-.gantt>div{border-bottom:1px solid var(--line);display:flex;align-items:center}
-.mh{grid-row:1;background:var(--navy2);color:#fff;justify-content:center;font-weight:700;font-size:13px;border-right:1px solid #fff}
-.wk{grid-row:2;background:var(--card);justify-content:center;font-size:9.5px;color:#4B5563;border-right:1px solid var(--line)}
-.cat{background:var(--card);justify-content:center;font-weight:700;color:var(--navy);font-size:11px;border-right:1px solid var(--line)}
-.lb{padding-left:8px;border-right:1px solid var(--line)}
+.slide{width:1600px;height:900px;background:#fff;margin:0 auto;position:relative;padding:32px 52px}
+h1{font-size:32px;font-weight:700;letter-spacing:.04em;line-height:1.3}
+.lead{font-size:14.5px;line-height:1.65;color:var(--gray);margin-top:8px;letter-spacing:.03em}
+.gantt{position:relative;margin-top:14px;display:grid;font-size:13px}
+.gantt>div.g{border-bottom:1px solid var(--line);display:flex;align-items:center}
+.mh{background:var(--navy2);color:#fff;justify-content:center;font-weight:700;font-size:13px;border-right:1px solid #fff}
+.dy{background:var(--card);flex-direction:column;justify-content:center;font-size:11.5px;line-height:1.35;color:#4B5563;border-right:1px solid var(--line)}
+.dy.off{color:#D0342C}
+.dy.hol{background:var(--holtx);color:#fff;font-weight:700}
+.cat{text-align:center;line-height:1.35;background:var(--card);justify-content:center;font-weight:700;color:var(--navy);font-size:12.5px;border-right:1px solid var(--line)}
+.hd{background:var(--card);justify-content:center;font-weight:700;color:var(--navy);border-right:1px solid var(--line)}
+.ow{padding-left:10px;border-right:1px solid var(--line);white-space:nowrap;font-size:12.5px;color:#4B5563}
+.lb{padding-left:10px;border-right:1px solid var(--line);white-space:nowrap}
 .cell{border-right:1px solid var(--line)}
-.cell.mb{border-right:1px solid #9aa3ad}
-.bar{position:absolute;height:17px;border-radius:2px;background:var(--navy2)}
+.cell.wk{border-right:1px solid #9aa3ad}
+.cell.off{background:#FAFAFB}
+.cell.hol{background:var(--hol)}
+.bar{position:absolute;height:15px;border-radius:2px;background:var(--navy2)}
 .bar.c{background:var(--blue)}
-.tp{position:absolute;height:19px;border:1.5px solid var(--green);background:#fff;border-radius:3px;color:var(--green);font-size:10.5px;font-weight:700;display:flex;align-items:center;justify-content:center;padding:0 6px}
-.legend{position:absolute;left:52px;bottom:40px;display:flex;gap:40px;font-size:12px;align-items:center}
-.legend i{display:inline-block;width:40px;height:12px;background:var(--navy2);vertical-align:middle;margin-right:8px;border-radius:2px}
-.legend i.c{background:var(--blue)}
-.fd{position:absolute;height:19px;background:#E8833A;color:#fff;border-radius:3px;font-size:10.5px;font-weight:700;display:flex;align-items:center;justify-content:center}
-.legend b.fd2{display:inline-block;background:#E8833A;color:#fff;font-size:10.5px;padding:2px 8px;border-radius:3px;margin-right:8px}
-.im{position:absolute;height:19px;background:#fff;border:1.5px solid #E8833A;color:#E8833A;border-radius:3px;font-size:10.5px;font-weight:700;display:flex;align-items:center;justify-content:center}
-.hol{position:absolute;background:repeating-linear-gradient(45deg,#eef0f3 0 6px,#e3e6ea 6px 12px);display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;letter-spacing:.3em;font-size:12px;font-weight:700;color:#6B7280}
-.legend b.im2{display:inline-block;background:#fff;border:1.5px solid #E8833A;color:#E8833A;font-size:10.5px;padding:1px 7px;border-radius:3px;margin-right:8px}
-.foot{position:absolute;right:52px;bottom:22px;font-size:10px;color:#9aa3ad}
-.note{position:absolute;left:52px;bottom:18px;font-size:11px;color:#4B5563}
+.bar.d{background:#C3C8CF}
+.lb.done,.ow.done{color:#9AA3AD}
+.bd{position:absolute;height:17px;border-radius:3px;font-size:9.5px;font-weight:700;display:flex;align-items:center;justify-content:center;white-space:nowrap;letter-spacing:-.03em;background:#fff}
+.bd.tp{border:1.5px solid var(--green);color:var(--green)}
+.bd.im{border:1.5px solid var(--orange);color:var(--orange)}
+.bd.ms{background:var(--orange);color:#fff}
+.bd.d{background:#C3C8CF;color:#fff}
+.legend{position:absolute;left:52px;bottom:68px;display:flex;gap:36px;font-size:13px;align-items:center}
+.legend i{display:inline-block;width:40px;height:13px;background:var(--navy2);vertical-align:middle;margin-right:8px;border-radius:2px}
+.legend i.c{background:var(--blue)}.legend i.d{background:#C3C8CF}.legend i.h{background:var(--holtx)}
+.legend b{display:inline-block;background:#fff;border:1.5px solid var(--orange);color:var(--orange);font-size:11px;padding:1px 7px;border-radius:3px;margin-right:8px}
+.legend b.tp{border-color:var(--green);color:var(--green)}
+.legend b.ms{background:var(--orange);color:#fff}
+.note{position:absolute;left:52px;bottom:18px;font-size:11.5px;line-height:1.7;color:#4B5563}
+.foot{position:absolute;right:52px;bottom:22px;font-size:11px;color:#9aa3ad}
 </style></head><body>
 <div class="slide">
   <h1>スケジュール</h1>
-  <p class="lead">11月18日時点の更新版。FIXしたデザインは翌週までに実装し（12/14・21の週はバッファ）、撮影・編集後、年明けに写真を差し替えて1/25の週の公開を目指します。</p>
+  <p class="lead">12月25日時点の更新版。採用サイトの制作と写真のスケジュールを加え、1/28（木）の公開と公開後のマニュアル作成までを1日単位でまとめています。<br>千葉（JFE）とJRの写真は掲載前に取引先様の許可が必要なため、レタッチを「許可取り用の初期レタッチ」と「掲載用の最終レタッチ」の2段階に分けます。</p>
   <div class="gantt" id="g"></div>
-  <div class="legend"><span><i></i>unouタスク</span><span><i class="c"></i>千代田興業様タスク（FB・検収）</span><span>✓①〜⑧ … タッチポイント（MTG）</span><span><b class="fd2">提出</b>ご提案・デザインの提出・FIX</span><span><b class="im2">1/3</b>実装完了</span></div>
+  <div class="legend"><span><i></i>unouタスク</span><span><i class="c"></i>千代田興業様タスク</span><span><i class="d"></i>完了</span><span><i class="h"></i>年末年始休暇（12/26〜1/3）</span><span><b class="tp">✓⑧</b>タッチポイント（MTG）</span><span><b>3/3</b>実装完了（3回中3回目）</span><span><b class="ms">公開</b>FIX・共有・公開</span></div>
+  <p class="note">初期レタッチ：JFEとわかる建物・ロゴ、砂埃など掲載できないものを消す／最終レタッチ：許可をいただいた後、掲載用に仕上げる。<br>写真の差し替えは千葉の最終レタッチが終わり次第始め、バルクの写真も仕上がり次第加えます。写真の作業は土日も作業日として組んでいます。土日・祝日（1/11 成人の日）は赤字で表示。12/16以前に完了した作業は省略。</p>
   <div class="foot">unou inc.｜千代田興業株式会社御中</div>
 </div>
 <script>
-const months=[["8月",5],["9月",4],["10月",4],["11月",5],["12月",4],["1月",4]];
-const weeks=["3日","10日","17日","24日","31日","7日","14日","21日","28日","5日","12日","19日","26日","2日","9日","16日","23日","30日","7日","14日","21日","28日","4日","11日","18日","25日"];
+// 列：12/17〜2/3（1日単位）
+const Y=m=>m>=8?2026:2027, D=s=>{const [m,d]=s.split('/').map(Number);return Date.UTC(Y(m),m-1,d)/864e5;};
+const DAY0=D('12/17'), ND=D('2/3')-DAY0+1;
+const HOL=[D('12/26'),D('1/3')], PUB=[D('1/11')];
+const C1=108, C2=290, C3=104, DW=20, HM=26, HD=36, H=21;
+const cols=[];for(let i=0;i<ND;i++)cols.push({d:DAY0+i,w:DW});
+const idx=s=>D(s)-DAY0;
+const X=[C1+C2+C3];cols.forEach((c,i)=>X.push(X[i]+c.w));
+// [区分, 作業, 担当, [[開始,終了,種別]], [[開始,終了,文字,種別]]]  種別 c=千代田興業様
 const rows=[
- ["要件定義","Kick Off",[],[[0,0,"✓①"]]],
- ["","経営層インタビュー（MVV策定）",[[1,3]],[[1,1,"✓②"]]],
- ["","ページの役割/目的定義・共通導線整理",[[1,4]],[]],
- ["","ブランド/デザインコンセプト定義",[[1,4]],[[3,3,"✓③"],[5,5,"✓④"]]],
- ["","MVVのご提案（10/22）→ 最終化（11月）",[[9,14]],[],[[11,"提案"]]],
- ["デザイン","WF作成・FIX",[[5,11]],[[8,8,"✓⑤"]]],
- ["","WF改善（デザイン初稿まで）",[[12,14]],[]],
- ["","トップページ（初稿 11/12 → FIX 11/16）",[[11,15]],[],[[14,"初稿"],[15,"FIX"]]],
- ["","下層ページ（3回に分けて提出）",[[14,17]],[],[[15,"1/3"],[16,"2/3"],[17,"3/3"]]],
- ["","デザインFB → FIX",[[14,17,"c"]],[[14,14,"✓⑥"]]],
- ["","写真の差し替え（デザイン）",[[22,22]],[]],
- ["撮影","下見（10/29）・撮影対象の決定・許可申請",[[12,17]],[[12,12,"✓⑦"]]],
- ["","撮影（12/14〜18）・編集",[[19,20]],[]],
- ["開発","コーディング（12月中旬以降はバッファ）",[[15,20]],[],[],[[16,"1/3"],[17,"2/3"],[18,"3/3"]]],
- ["","CMS構築・CMSマニュアル作成",[[18,20]],[]],
- ["","写真の差し替え（実装）",[[23,23]],[]],
- ["","テスト・検収",[[24,24,"c"]],[[24,24,"✓⑧"]]],
- ["","デプロイ・公開（1/25の週）",[[25,25]],[]],
+ ["実装","ニュース・お問い合わせ（実装・修正）","鈴木",[["12/24","12/28"]],[["12/28","12/28","3/3","im"]]],
+ ["","事業紹介の修正・デザイン回答内容の反映","鈴木",[["12/24","12/25"]]],
+ ["","サーバーのご契約（Xserver・1/15）","千代田興業様",[["1/15","1/15","c"]]],
+ ["","CMS構築（サーバー契約後・3営業日）","鈴木",[["1/18","1/20"]]],
+ ["採用サイト","WF FIX（12/24）","西坂",[],[["12/24","12/24","FIX","ms"]]],
+ ["","デザイン（2.5週間・年末年始を挟む）","西長",[["12/25","1/11"]]],
+ ["","デザインのご確認（3営業日）","千代田興業様",[["1/12","1/14","c"]]],
+ ["","実装（7営業日）","鈴木",[["1/15","1/25"]]],
+ ["写真：JR","写真選定","吉間",[["12/17","12/19"]]],
+ ["","初期レタッチ（許可取り用）","西長",[["12/20","12/21"]]],
+ ["","確認資料のご共有","西坂",[],[["12/22","12/22","共有","ms"]]],
+ ["","取引先様の許可取得","千代田興業様",[["12/23","12/25","c"],["1/4","1/10","c"]]],
+ ["","最終レタッチ","西長",[["1/11","1/14"]]],
+ ["写真：千葉","写真選定","吉間",[["12/17","12/19"]]],
+ ["","初期レタッチ（許可取り用）","西長",[["12/20","12/21"]]],
+ ["","確認資料のご共有","西坂",[],[["12/22","12/22","共有","ms"]]],
+ ["","取引先様の許可取得","千代田興業様",[["12/23","12/25","c"],["1/4","1/12","c"]]],
+ ["","最終レタッチ","西長",[["1/13","1/16"]]],
+ ["写真：許可不要","写真選定（本社・浮島・扇島ほか）","吉間",[["12/17","12/25"]]],
+ ["","最終レタッチ","西長",[["1/4","1/8"]]],
+ ["写真：バルク","撮影（1/16・土）","吉間・西長",[["1/16","1/16"]]],
+ ["","写真選定・最終レタッチ","吉間・西長",[["1/17","1/19"]]],
+ ["サイト反映<br>・公開","写真の差し替え（デザイン）","西長",[["1/17","1/20"]]],
+ ["","写真の差し替え（実装）","鈴木",[["1/21","1/24"]]],
+ ["","本番公開の準備（ドメイン切り替えなど）","鈴木",[["1/21","1/22"]]],
+ ["","テスト・検収","千代田興業様",[["1/17","1/27","c"]],[["1/18","1/22","✓⑧（1/18の週）","tp"]]],
+ ["","公開（1/28・木）","鈴木",[],[["1/28","1/28","公開","ms"]]],
+ ["","CMSマニュアル作成（公開後・5日間）","鈴木",[["1/28","2/1"]]],
 ];
+// 12/22までに終わる作業は完了としてグレー表示
+const DONE=D('12/22'), isDone=r=>[...r[3],...(r[4]||[])].every(x=>D(x[1])<=DONE);
 const g=document.getElementById('g');
-let html='<div style="grid-row:1/3;border:none"></div><div style="grid-row:1/3;border:none"></div>';
-let col=3;
-months.forEach(([m,n])=>{html+=`<div class="mh" style="grid-column:${col}/${col+n}">${m}</div>`;col+=n;});
-weeks.forEach((w,i)=>{html+=`<div class="wk" style="grid-column:${i+3}">${w}</div>`;});
-const catRows={};rows.forEach((r,i)=>{if(r[0]){catRows[r[0]]=[i];}else{const k=Object.keys(catRows).pop();catRows[k].push(i);}});
-Object.entries(catRows).forEach(([k,v])=>{html+=`<div class="cat" style="grid-column:1;grid-row:${v[0]+3}/${v[v.length-1]+4}">${k}</div>`;});
-rows.forEach((r,i)=>{html+=`<div class="lb" style="grid-column:2;grid-row:${i+3}">${r[1]}</div>`;
- for(let c=0;c<26;c++){const mb=[4,8,12,17,21].includes(c);html+=`<div class="cell${mb?' mb':''}" style="grid-column:${c+3};grid-row:${i+3}"></div>`;}});
-g.innerHTML=html;
-const X0=52+230, W=34, Y0=50, H=25;
+g.style.gridTemplateColumns=`${C1}px ${C2}px ${C3}px `+cols.map(c=>c.w+'px').join(' ');
+g.style.gridTemplateRows=`${HM}px ${HD}px repeat(${rows.length},${H}px)`;
+const dt=c=>new Date(c.d*864e5), isHol=c=>c.d>=HOL[0]&&c.d<=HOL[1];
+const isOff=c=>([0,6].includes(dt(c).getUTCDay())||PUB.includes(c.d));
+let html=['区分','作業','担当'].map((t,i)=>`<div class="g hd" style="grid-row:1/3;grid-column:${i+1}">${t}</div>`).join('');
+for(let i=0;i<cols.length;){const m=dt(cols[i]).getUTCMonth();let j=i;while(j<cols.length&&dt(cols[j]).getUTCMonth()===m)j++;
+ html+=`<div class="g mh" style="grid-row:1;grid-column:${i+4}/${j+4}">${m+1}月</div>`;i=j;}
+const cls=c=>isHol(c)?' hol':isOff(c)?' off':'';
+const wkEnd=c=>dt(c).getUTCDay()===0;
+cols.forEach((c,i)=>{html+=`<div class="g dy${cls(c)}" style="grid-row:2;grid-column:${i+4}"><span>${dt(c).getUTCDate()}</span><span>${'日月火水木金土'[dt(c).getUTCDay()]}</span></div>`;});
 rows.forEach((r,i)=>{
- r[2].forEach(([s,e,c])=>{const b=document.createElement('div');b.className='bar'+(c?' c':'');b.style.left=(X0+s*W+2)+'px';b.style.width=((e-s+1)*W-4)+'px';b.style.top=(Y0+i*H+4)+'px';g.appendChild(b);});
- r[3].forEach(([s,e,t])=>{const b=document.createElement('div');b.className='tp';b.textContent=t;b.style.left=(X0+s*W+3)+'px';b.style.width=(W-6)+'px';b.style.top=(Y0+i*H+3)+'px';g.appendChild(b);});
- (r[4]||[]).forEach(x=>{const [w,t]=Array.isArray(x)?x:[x,'初稿'];const b=document.createElement('div');b.className='fd';b.textContent=t;b.style.left=(X0+w*W+3)+'px';b.style.width=(W-6)+'px';b.style.top=(Y0+i*H+3)+'px';g.appendChild(b);});
- (r[5]||[]).forEach(([w,t])=>{const b=document.createElement('div');b.className='im';b.textContent=t;b.style.left=(X0+w*W+3)+'px';b.style.width=(W-6)+'px';b.style.top=(Y0+i*H+3)+'px';g.appendChild(b);});
+ if(r[0]){let n=i+1;while(n<rows.length&&!rows[n][0])n++;html+=`<div class="g cat" style="grid-column:1;grid-row:${i+3}/${n+3}">${r[0]}</div>`;}
+ html+=`<div class="g lb${isDone(r)?' done':''}" style="grid-column:2;grid-row:${i+3}">${r[1]}</div><div class="g ow${isDone(r)?' done':''}" style="grid-column:3;grid-row:${i+3}">${r[2]}</div>`;
+ cols.forEach((c,k)=>{html+=`<div class="g cell${cls(c)}${wkEnd(c)?' wk':''}" style="grid-column:${k+4};grid-row:${i+3}"></div>`;});
 });
-{const h=document.createElement('div');h.className='hol';h.style.left=(X0+21*W)+'px';h.style.width=W+'px';h.style.top=Y0+'px';h.style.height=(rows.length*H)+'px';h.textContent='正月休暇';g.appendChild(h);}
+g.innerHTML=html;
+const put=(c,s,e,i,h,pad,t)=>{const b=document.createElement('div'),a=X[idx(s)],z=X[idx(e)+1];b.className=c;b.style.left=(a+pad)+'px';b.style.width=(z-a-pad*2-(pad?0:1))+'px';b.style.top=(HM+HD+i*H+(H-1-h)/2)+'px';if(t)b.textContent=t;g.appendChild(b);};
+rows.forEach((r,i)=>{
+ r[3].forEach(([s,e,c])=>put('bar '+(isDone(r)?'d':c||''),s,e,i,15,1));
+ (r[4]||[]).forEach(([s,e,t,c])=>put('bd '+(isDone(r)?'d':c),s,e,i,17,0,t));
+});
 
-const fit=()=>{const sl=document.querySelector('.slide');const sc=Math.min(1,(window.innerWidth-48)/1280);sl.style.transformOrigin='top left';sl.style.transform=`scale(${sc})`;sl.style.marginLeft=Math.max(0,(window.innerWidth-48-1280*sc)/2)+'px';document.body.style.height=(720*sc+48)+'px';};
+const fit=()=>{const sl=document.querySelector('.slide');const sc=Math.min(1,(window.innerWidth-48)/1600);sl.style.transformOrigin='top left';sl.style.transform=`scale(${sc})`;sl.style.marginLeft=Math.max(0,(window.innerWidth-48-1600*sc)/2)+'px';document.body.style.height=(900*sc+48)+'px';};
 addEventListener('resize',fit);fit();
 </script>
 </body></html>
